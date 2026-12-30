@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Amer — Critical Care Nursing</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=Hn3Nt8ed4g6UxfWaK_wO49Tbeywy5hasBr-kjrbB9-vc_Uz7G6_C4RyG4-iMHiSI8TpmNMm14daRUvma0FdYXLG5Lla3AeKP-2f8vgXFu_gJBg3yJcyr76vckuQTLliBN5kwIZ0OmggJt8XucyNDWEe69IGkl54IsLJ9p0_bbxipH_xVvZQpk-FwVkwzqjZUg1m36rH1dmVX-rWCg1wHKzp2txNcvpx7wFt_aTB6jw6N1Y70QLu5LyOL1PLzAA1EdwO965sySAXTkijJMyDiH5EPYmfDmztgGCoMxGFSCryIdODKNpdEomIXv7-Hq1Y5Ul00UEvxovWRcO_ZBktdXXM4-9yEAZ5TNXEPTIAwAXw" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCak9UWTJPVEJrTVdJNFlqZzVOekZtTURBd05qWXpaR0U1WmpFMU0ySmhNREEwWVRRME5ERmxZalV5T0RJMk5UUVNDeElIRVAzZ3B1TGFCeGdCJmZpbGVuYW1lPXF1aXpfYW1lcl9wb3BfdWlfd2l0aF9pbnRyby5odG1sJm9waT0xMDMxMzUwNTA"/><style>
+  :root, [data-theme="mint"] {
+    --bg-a: #e8faf0;
+    --bg-b: #f3f7ff;
+    --bg-c: #fff1f5;
+    --card: #ffffff;
+    --ink: #111827;
+    --muted: #6b7280;
+    --border: #18181b;
+    --soft-border: #e5e7eb;
+    --accent: #689bf2;
+    --accent-dark: #4f7fe0;
+    --mint: #c6f3d6;
+    --mint-dark: #1f9d55;
+    --green-fill: #229a42;
+    --peach: #ffe8d6;
+    --coral: #ffb09c;
+    --coral-deep: #ff8c73;
+    --lilac: #d8c8fb;
+    --lilac-deep: #b89ff6;
+    --blue-soft: #d9ecff;
+    --pink-soft: #ffd9e6;
+    --yellow-soft: #fff2c6;
+    --gold: #fbbf24;
+    --red: #ef4444;
+    --ad-grad: linear-gradient(90deg, #ffb09c 0%, #ffd9e6 35%, #d8c8fb 70%, #c6f3d6 100%);
+  }
+  [data-theme="ocean"] {
+    --bg-a: #e0f2fe; --bg-b: #eef2ff; --bg-c: #f0fdfa;
+    --accent: #3b82f6; --accent-dark: #2563eb;
+    --mint: #bae6fd; --mint-dark: #0284c7; --green-fill: #0ea5e9;
+    --peach: #e0e7ff; --coral: #93c5fd; --coral-deep: #60a5fa;
+    --lilac: #c7d2fe; --lilac-deep: #818cf8;
+  }
+  [data-theme="berry"] {
+    --bg-a: #fce7f3; --bg-b: #f3e8ff; --bg-c: #fff1f2;
+    --accent: #ec4899; --accent-dark: #db2777;
+    --mint: #fbcfe8; --mint-dark: #be185d; --green-fill: #16a34a;
+    --peach: #fae8ff; --coral: #f9a8d4; --coral-deep: #f472b6;
+    --lilac: #e9d5ff; --lilac-deep: #c084fc;
+  }
+  [data-theme="dark"] {
+    --bg-a: #0f172a; --bg-b: #111827; --bg-c: #1e1b4b;
+    --card: #1e293b; --ink: #f8fafc; --muted: #94a3b8;
+    --border: #475569; --soft-border: #334155;
+    --accent: #60a5fa; --accent-dark: #3b82f6;
+    --mint: #14532d; --mint-dark: #4ade80; --green-fill: #16a34a;
+    --peach: #3b2f2f; --coral: #7f1d1d; --coral-deep: #991b1b;
+    --lilac: #312e81; --lilac-deep: #4338ca;
+    --blue-soft: #1e3a5f; --pink-soft: #4c1d3d; --yellow-soft: #423310;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    min-height: 100vh;
+    background:
+      repeating-conic-gradient(from 0deg at 50% 40%,
+        rgba(255,255,255,0.45) 0deg 12deg,
+        transparent 12deg 24deg),
+      linear-gradient(135deg, var(--bg-a) 0%, var(--bg-b) 50%, var(--bg-c) 100%);
+    background-attachment: fixed;
+    padding-bottom: 108px;
+    transition: background 0.25s, color 0.25s;
+  }
+
+  /* === 3-SECOND ADORABLE INTRO SPLASH === */
+  .intro-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background:
+      repeating-conic-gradient(from 0deg at 50% 50%,
+        rgba(255,255,255,0.45) 0deg 15deg,
+        transparent 15deg 30deg),
+      linear-gradient(135deg, var(--bg-a) 0%, var(--bg-b) 50%, var(--bg-c) 100%);
+    overflow: hidden;
+    transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1), transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .intro-overlay.hide {
+    opacity: 0;
+    transform: scale(1.06);
+    pointer-events: none;
+  }
+  .intro-floaters {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .floater {
+    position: absolute;
+    font-size: 28px;
+    opacity: 0;
+    animation: popFloat 2.8s ease-in-out forwards;
+  }
+  .floater.f1 { top: 18%; left: 14%; animation-delay: 0.1s; }
+  .floater.f2 { top: 22%; right: 16%; animation-delay: 0.3s; }
+  .floater.f3 { bottom: 24%; left: 18%; animation-delay: 0.45s; }
+  .floater.f4 { bottom: 20%; right: 14%; animation-delay: 0.2s; }
+  .floater.f5 { top: 45%; left: 8%; font-size: 22px; animation-delay: 0.55s; }
+  .floater.f6 { top: 42%; right: 9%; font-size: 22px; animation-delay: 0.4s; }
+  @keyframes popFloat {
+    0%   { opacity: 0; transform: scale(0) translateY(20px) rotate(-15deg); }
+    25%  { opacity: 1; transform: scale(1.2) translateY(0) rotate(10deg); }
+    50%  { transform: scale(1) translateY(-10px) rotate(-6deg); }
+    85%  { opacity: 1; transform: scale(1.05) translateY(-18px) rotate(8deg); }
+    100% { opacity: 0; transform: scale(0.8) translateY(-30px) rotate(0deg); }
+  }
+  .intro-card {
+    position: relative;
+    background: var(--card);
+    border: 3px solid var(--border);
+    border-radius: 34px;
+    padding: 36px 40px 30px;
+    text-align: center;
+    box-shadow: 0 12px 0 var(--border);
+    max-width: 340px;
+    width: 88%;
+    animation: cardBounceIn 0.65s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+  @keyframes cardBounceIn {
+    0%   { opacity: 0; transform: scale(0.6) translateY(30px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+  }
+  .intro-avatar {
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--mint), var(--blue-soft));
+    border: 3px solid var(--border);
+    display: grid;
+    place-items: center;
+    font-size: 46px;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.08);
+    animation: avatarWiggle 1.2s ease-in-out infinite;
+  }
+  @keyframes avatarWiggle {
+    0%, 100% { transform: translateY(0) rotate(-4deg); }
+    50%      { transform: translateY(-8px) rotate(4deg); }
+  }
+  .intro-badge {
+    display: inline-block;
+    background: var(--yellow-soft);
+    color: #111827;
+    border: 2px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .intro-title {
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1.1;
+    margin-bottom: 4px;
+  }
+  .intro-sub {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+  .intro-ecg {
+    width: 140px;
+    height: 30px;
+    margin: 0 auto 16px;
+    display: block;
+  }
+  .ecg-path {
+    fill: none;
+    stroke: var(--accent-dark);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 220;
+    stroke-dashoffset: 220;
+    animation: drawEcg 1.4s ease-in-out forwards 0.25s;
+  }
+  @keyframes drawEcg {
+    to { stroke-dashoffset: 0; }
+  }
+  .intro-progress-wrap {
+    width: 100%;
+    height: 12px;
+    background: var(--bg-b);
+    border: 2px solid var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+    padding: 1px;
+  }
+  .intro-progress-bar {
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--coral), var(--lilac), var(--mint-dark));
+    animation: fillBar 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  @keyframes fillBar {
+    0%   { width: 0%; }
+    100% { width: 100%; }
+  }
+  .intro-credit {
+    margin-top: 12px;
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--muted);
+  }
+
+  /* FROZEN ANIMATED COPYRIGHT TASKBAR */
+  .frozen-taskbar {
+    position: sticky;
+    top: 0;
+    z-index: 1200;
+    height: 36px;
+    background: var(--ad-grad);
+    border-bottom: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 0 12px;
+  }
+  .taskbar-ad {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: #111827;
+    letter-spacing: 0.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    animation: fadeAppearDisappear 4.2s ease-in-out infinite;
+  }
+  @keyframes fadeAppearDisappear {
+    0% { opacity: 0; transform: translateY(8px) scale(0.96); }
+    16% { opacity: 1; transform: translateY(0) scale(1); }
+    78% { opacity: 1; transform: translateY(0) scale(1); }
+    100% { opacity: 0; transform: translateY(-8px) scale(0.96); }
+  }
+
+  /* Pulsing, dancing, flying heart */
+  .heart-stage {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px; height: 22px;
+  }
+  .heart-main {
+    display: inline-block;
+    font-size: 15px;
+    filter: drop-shadow(0 0 5px rgba(255,46,99,0.55));
+    animation: beatDance 1.05s infinite ease-in-out;
+  }
+  @keyframes beatDance {
+    0%, 100% { transform: scale(1) rotate(-10deg) translateY(0); }
+    25% { transform: scale(1.32) rotate(12deg) translateY(-3px); }
+    50% { transform: scale(0.92) rotate(-12deg) translateY(0); }
+    75% { transform: scale(1.26) rotate(10deg) translateY(-4px); }
+  }
+  .flying-heart {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    font-size: 13px;
+    animation: flyUp 1.8s ease-out forwards;
+  }
+  @keyframes flyUp {
+    0% { transform: translateY(0) scale(0.6) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-76px) scale(1.4) rotate(24deg); opacity: 0; }
+  }
+
+  /* MAIN APP SHELL (clean soft-pop card container) */
+  .app-shell {
+    max-width: 960px;
+    margin: 18px auto 0;
+    padding: 0 16px;
+  }
+
+  /* TOP GREETING HEADER */
+  .top-header {
+    position: sticky;
+    top: 36px;
+    z-index: 1000;
+    background: color-mix(in srgb, var(--card) 92%, transparent);
+    backdrop-filter: blur(10px);
+    border: 2px solid var(--border);
+    border-radius: 24px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.06);
+    margin-bottom: 18px;
+  }
+  .user-left { display: flex; align-items: center; gap: 12px; }
+  .avatar-circle {
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #c6f3d6, #d9ecff);
+    border: 2px solid var(--border);
+    display: grid; place-items: center;
+    font-size: 22px; font-weight: 900;
+  }
+  .user-left .greet { font-size: 17px; font-weight: 900; line-height: 1.15; }
+  .user-left .sub { font-size: 12px; font-weight: 700; color: var(--muted); }
+
+  .header-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .coin-pill {
+    background: var(--mint);
+    color: #111827;
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 900;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .icon-btn {
+    background: var(--card);
+    color: var(--ink);
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform 0.12s;
+  }
+  .icon-btn:hover { transform: translateY(-1px); }
+  .swatches { display: inline-flex; gap: 5px; align-items: center; }
+  .swatch {
+    width: 18px; height: 18px; border-radius: 50%;
+    border: 2px solid var(--border); cursor: pointer;
+  }
+
+  /* HERO BANNER */
+  .hero-banner {
+    background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,0.28) 0 2px, transparent 2px 36px),
+      repeating-linear-gradient(0deg, rgba(255,255,255,0.28) 0 2px, transparent 2px 36px),
+      linear-gradient(135deg, var(--mint) 0%, #e4fbee 100%);
+    border: 2px solid var(--border);
+    border-radius: 28px;
+    padding: 24px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 0 rgba(0,0,0,0.05);
+    color: #111827;
+  }
+  .hero-copy h1 { font-size: 28px; font-weight: 900; line-height: 1.15; margin-bottom: 6px; }
+  .hero-copy p { font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 16px; max-width: 420px; }
+  .btn-pill-outline {
+    background: #fff;
+    color: #111827;
+    border: 2px solid #18181b;
+    border-radius: 999px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 3px 0 #18181b;
+    transition: transform 0.1s, box-shadow 0.1s;
+  }
+  .btn-pill-outline:active { transform: translateY(2px); box-shadow: 0 1px 0 #18181b; }
+  .hero-trophy {
+    font-size: 86px;
+    line-height: 1;
+    filter: drop-shadow(0 12px 16px rgba(0,0,0,0.14));
+    transform: rotate(-8deg);
+    user-select: none;
+  }
+
+  /* SECTION HEADERS */
+  .section-head {
+    display: flex; align-items: center; justify-content: space-between;
+    margin: 18px 4px 12px;
+  }
+  .section-head h2 { font-size: 19px; font-weight: 900; }
+  .section-head button {
+    background: none; border: none; color: var(--muted);
+    font-size: 13px; font-weight: 800; cursor: pointer;
+  }
+
+  /* CATEGORIES PASTEL SQUARES */
+  .cat-squares {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+  .cat-tile {
+    border: 2px solid var(--border);
+    border-radius: 22px;
+    padding: 14px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.15s;
+    color: #111827;
+    box-shadow: 0 4px 0 rgba(0,0,0,0.06);
+  }
+  .cat-tile:hover { transform: translateY(-3px); }
+  .cat-tile .ico { font-size: 32px; display: block; margin-bottom: 6px; }
+  .cat-tile .title { font-size: 12.5px; font-weight: 900; line-height: 1.2; }
+  .cat-tile .cnt { font-size: 11px; font-weight: 700; opacity: 0.72; margin-top: 2px; }
+  .bg-lilac { background: var(--lilac); }
+  .bg-yellow { background: var(--yellow-soft); }
+  .bg-pink { background: var(--pink-soft); }
+  .bg-blue { background: var(--blue-soft); }
+  .bg-mint { background: var(--mint); }
+  .bg-peach { background: var(--peach); }
+
+  /* POPULAR QUIZ WIDE CARDS */
+  .popular-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .pop-card {
+    border: 2px solid var(--border);
+    border-radius: 26px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+    color: #111827;
+    box-shadow: 0 6px 0 rgba(0,0,0,0.06);
+    transition: transform 0.15s;
+  }
+  .pop-card:hover { transform: translateY(-3px); }
+  .pop-card.coral { background: linear-gradient(135deg, var(--coral) 0%, #ffd0c4 100%); }
+  .pop-card.lilac { background: linear-gradient(135deg, var(--lilac) 0%, #ece4ff 100%); }
+  .pop-ico {
+    width: 68px; height: 68px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.65);
+    border: 2px solid var(--border);
+    display: grid; place-items: center;
+    font-size: 36px; flex-shrink: 0;
+  }
+  .pop-card h3 { font-size: 19px; font-weight: 900; margin-bottom: 3px; }
+  .pop-card p { font-size: 13px; font-weight: 600; color: #374151; }
+  .avatar-stack { display: flex; margin-top: 8px; }
+  .avatar-stack span {
+    width: 26px; height: 26px; border-radius: 50%;
+    border: 2px solid #18181b;
+    background: #fff;
+    display: grid; place-items: center;
+    font-size: 12px; font-weight: 900;
+    margin-left: -6px;
+  }
+  .avatar-stack span:first-child { margin-left: 0; }
+  .avatar-stack span.more { background: #18181b; color: #fff; font-size: 10px; }
+
+  /* QUIZ SCREEN */
+  .quiz-card {
+    background: var(--card);
+    border: 2px solid var(--border);
+    border-radius: 30px;
+    padding: 24px;
+    max-width: 720px;
+    margin: 0 auto;
+    box-shadow: 0 10px 0 rgba(0,0,0,0.06);
+  }
+  .q-meta-row {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; margin-bottom: 18px; flex-wrap: wrap;
+  }
+  .q-count { font-size: 14px; font-weight: 800; color: var(--muted); }
+  .q-timer {
+    background: var(--bg-b);
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px; font-weight: 900;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .q-title {
+    font-size: 22px; font-weight: 900; line-height: 1.38;
+    margin-bottom: 18px;
+  }
+  .q-focus-box {
+    background: var(--peach);
+    border: 2px solid #f4b183;
+    border-radius: 22px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    color: #111827;
+  }
+  .q-focus-box .badge-cat {
+    font-size: 13px; font-weight: 900;
+    background: #fff; border: 1.5px solid #18181b;
+    border-radius: 999px; padding: 5px 12px;
+  }
+  .q-focus-box .focus-ico { font-size: 40px; line-height: 1; }
+
+  .opts-list { display: grid; gap: 12px; margin-bottom: 16px; }
+  .opt-row {
+    width: 100%;
+    text-align: left;
+    background: var(--card);
+    color: var(--ink);
+    border: 2px solid var(--soft-border);
+    border-radius: 999px;
+    padding: 12px 18px 12px 12px;
+    display: flex; align-items: center; gap: 14px;
+    font-size: 15px; font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .opt-row:hover:not(:disabled) { border-color: var(--border); transform: translateX(2px); }
+  .opt-badge {
+    width: 34px; height: 34px; border-radius: 50%;
+    background: var(--mint);
+    color: #111827;
+    font-weight: 900; font-size: 14px;
+    display: grid; place-items: center;
+    flex-shrink: 0;
+  }
+  .opt-row.correct {
+    background: var(--green-fill);
+    border-color: #14532d;
+    color: #ffffff;
+  }
+  .opt-row.correct .opt-badge {
+    background: #ffffff;
+    color: var(--green-fill);
+  }
+  .opt-row.wrong {
+    background: #fee2e2;
+    border-color: var(--red);
+    color: #7f1d1d;
+  }
+  .opt-row.wrong .opt-badge {
+    background: var(--red);
+    color: #fff;
+  }
+
+  .rationale-box {
+    display: none;
+    background: var(--blue-soft);
+    color: #111827;
+    border: 2px solid var(--border);
+    border-radius: 20px;
+    padding: 14px 18px;
+    font-size: 14px; line-height: 1.5;
+    margin-bottom: 18px;
+  }
+  .rationale-box.show { display: block; }
+
+  .quiz-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 8px;
+  }
+  .btn-back {
+    background: var(--card);
+    color: var(--ink);
+    border: 2.5px solid var(--border);
+    border-radius: 999px;
+    padding: 13px 18px;
+    font-size: 15px; font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 4px 0 var(--border);
+  }
+  .btn-next {
+    background: var(--accent);
+    color: #fff;
+    border: 2.5px solid var(--border);
+    border-radius: 999px;
+    padding: 13px 18px;
+    font-size: 15px; font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 4px 0 var(--border);
+  }
+  .btn-back:active, .btn-next:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--border); }
+
+  /* LEADERBOARD / STATS SCREEN */
+  .lb-card {
+    background: var(--card);
+    border: 2px solid var(--border);
+    border-radius: 30px;
+    padding: 24px;
+    max-width: 720px;
+    margin: 0 auto;
+    box-shadow: 0 10px 0 rgba(0,0,0,0.06);
+  }
+  .lb-title { text-align: center; font-size: 24px; font-weight: 900; margin-bottom: 20px; }
+  .podium {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr 1fr;
+    gap: 12px;
+    align-items: end;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .pod-col .pod-avatar {
+    width: 66px; height: 66px;
+    border-radius: 50%;
+    border: 3px solid var(--border);
+    margin: 0 auto 8px;
+    display: grid; place-items: center;
+    font-size: 28px;
+    background: #fff;
+  }
+  .pod-col .pod-name { font-size: 13px; font-weight: 900; margin-bottom: 4px; }
+  .pod-col .pod-score {
+    display: inline-block;
+    font-size: 12px; font-weight: 900;
+    padding: 3px 10px; border-radius: 999px;
+    background: var(--mint); color: #111827;
+    border: 1.5px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .pod-bar {
+    border: 2px solid var(--border);
+    border-radius: 18px 18px 10px 10px;
+    color: #111827; font-weight: 900; font-size: 26px;
+    display: grid; place-items: center;
+  }
+  .pod-bar.p2 { height: 92px; background: linear-gradient(180deg, #f9a8d4, #e879f9); }
+  .pod-bar.p1 { height: 132px; background: linear-gradient(180deg, #86efac, #34d399); }
+  .pod-bar.p3 { height: 74px; background: linear-gradient(180deg, #bae6fd, #60a5fa); }
+
+  .rank-row {
+    border: 2px solid var(--soft-border);
+    border-radius: 999px;
+    padding: 12px 16px;
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 10px;
+    background: var(--card);
+  }
+  .rank-left { display: flex; align-items: center; gap: 12px; }
+  .rank-num { font-size: 15px; font-weight: 900; color: var(--muted); min-width: 28px; }
+  .rank-title { font-size: 14px; font-weight: 900; }
+  .rank-sub { font-size: 12px; font-weight: 600; color: var(--muted); }
+  .rank-pill {
+    background: var(--yellow-soft);
+    color: #111827;
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 12px; font-weight: 900;
+  }
+
+  /* SEARCH / BANK */
+  .search-input {
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 999px;
+    border: 2px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font-size: 15px; font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .bank-card {
+    background: var(--card);
+    border: 2px solid var(--soft-border);
+    border-radius: 22px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+  }
+
+  /* FLOATING BOTTOM PILL DOCK */
+  .bottom-dock {
+    position: fixed;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1100;
+    background: var(--card);
+    border: 2.5px solid var(--border);
+    border-radius: 999px;
+    padding: 6px;
+    display: flex;
+    gap: 6px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.18);
+  }
+  .dock-btn {
+    width: 56px; height: 46px;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background: transparent;
+    color: var(--ink);
+    font-size: 20px;
+    cursor: pointer;
+    display: grid; place-items: center;
+    transition: all 0.15s;
+  }
+  .dock-btn.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--border);
+  }
+
+  .hidden { display: none !important; }
+  @media (max-width: 600px) {
+    .hero-trophy { font-size: 64px; }
+    .q-title { font-size: 19px; }
+  }
+</style>
+</head>
+<body data-theme="mint">
+
+<!-- 3-SECOND INTRO ANIMATION -->
+<div class="intro-overlay" id="intro-overlay" aria-hidden="true">
+  <div class="intro-floaters">
+    <span class="floater f1">🫁</span>
+    <span class="floater f2">🧠</span>
+    <span class="floater f3">🩺</span>
+    <span class="floater f4">❤️</span>
+    <span class="floater f5">✨</span>
+    <span class="floater f6">💊</span>
+  </div>
+
+  <div class="intro-card">
+    <div class="intro-avatar">👨‍⚕️</div>
+    <div class="intro-badge">Critical Care Nursing</div>
+    <div class="intro-title">Quiz Amer</div>
+    <div class="intro-sub">Ready to save lives &amp; ace exams?</div>
+
+    <svg class="intro-ecg" viewBox="0 0 140 30">
+      <path class="ecg-path" d="M2,15 L35,15 L44,6 L53,24 L62,3 L72,27 L80,15 L138,15" />
+    </svg>
+
+    <div class="intro-progress-wrap">
+      <div class="intro-progress-bar"></div>
+    </div>
+    <div class="intro-credit">© 2026 AMER ALSHARIF</div>
+  </div>
+</div>
+
+<!-- FROZEN ANIMATED ADVERTISING TASKBAR -->
+<div class="frozen-taskbar" id="frozen-taskbar">
+  <div class="taskbar-ad" id="taskbar-ad">
+    © 2026 AMER <span class="heart-stage" id="tb-heart"><span class="heart-main">❤️</span></span> ALSHARIF — All Rights Reserved
+  </div>
+</div>
+
+<div class="app-shell">
+  <!-- TOP HEADER -->
+  <header class="top-header">
+    <div class="user-left">
+      <div class="avatar-circle">👨‍⚕️</div>
+      <div>
+        <div class="greet">Hello Amer</div>
+        <div class="sub">Critical Care Nursing</div>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="swatches" title="Theme">
+        <button class="swatch" style="background:#c6f3d6" onclick="setTheme('mint')" title="Mint Pop"></button>
+        <button class="swatch" style="background:#93c5fd" onclick="setTheme('ocean')" title="Ocean"></button>
+        <button class="swatch" style="background:#f9a8d4" onclick="setTheme('berry')" title="Berry"></button>
+        <button class="swatch" style="background:#1e293b" onclick="setTheme('dark')" title="Dark"></button>
+      </div>
+      <button class="icon-btn" id="fs-btn" onclick="toggleFullScreen()">⛶ Full</button>
+      <div class="coin-pill">🪙 <span id="coins">0</span></div>
+    </div>
+  </header>
+
+  <!-- HOME TAB -->
+  <section id="tab-home">
+    <div class="hero-banner">
+      <div class="hero-copy">
+        <h1>Daily Quiz<br>Competition</h1>
+        <p>Master all 205 Critical Care Nursing questions &amp; climb your personal leaderboard.</p>
+        <button class="btn-pill-outline" onclick="startQuiz('ALL')">Start Quiz</button>
+      </div>
+      <div class="hero-trophy">🏆</div>
+    </div>
+
+    <div class="section-head">
+      <h2>Categories</h2>
+      <button onclick="startQuiz('ALL')">See All</button>
+    </div>
+    <div class="cat-squares" id="cat-squares"></div>
+
+    <div class="section-head">
+      <h2>Popular Quiz</h2>
+      <button onclick="showTab('bank')">See All</button>
+    </div>
+    <div class="popular-grid">
+      <div class="pop-card coral" onclick="startQuiz('ALL')">
+        <div class="pop-ico">📘</div>
+        <div>
+          <h3>Study Master</h3>
+          <p>Practice all 205 academic &amp; exam-based MCQs</p>
+          <div class="avatar-stack">
+            <span>🩺</span><span>🧠</span><span>🫁</span><span class="more">205</span>
+          </div>
+        </div>
+      </div>
+      <div class="pop-card lilac" onclick="showTab('leaderboard')">
+        <div class="pop-ico">💡</div>
+        <div>
+          <h3>Startup Stats</h3>
+          <p>Explore top scoring modules &amp; accuracy records</p>
+          <div class="avatar-stack">
+            <span>🥇</span><span>🥈</span><span>🥉</span><span class="more" id="acc-chip">0%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ TAB -->
+  <section id="tab-quiz" class="hidden">
+    <div class="quiz-card">
+      <div class="q-meta-row">
+        <div class="q-count" id="q-count">Question 1 of 205</div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button class="icon-btn" onclick="toggleBookmark()" id="bm-btn">☆ Save</button>
+          <button class="icon-btn" onclick="shuffleDeck()">🔀</button>
+          <div class="q-timer">⏱ <span id="q-timer">00:00</span></div>
+        </div>
+      </div>
+
+      <div class="q-title" id="q-text">Loading...</div>
+
+      <div class="q-focus-box">
+        <div>
+          <span class="badge-cat" id="q-cat">Module</span>
+          <div style="font-size:12.5px;font-weight:700;margin-top:6px;opacity:0.8">Tap an option below to check your answer</div>
+        </div>
+        <div class="focus-ico" id="q-ico">🫁</div>
+      </div>
+
+      <div class="opts-list" id="q-opts"></div>
+
+      <div class="rationale-box" id="q-exp"></div>
+
+      <div style="display:flex;justify-content:flex-end;margin-bottom:8px">
+        <button class="icon-btn" onclick="toggleHint()">💡 Hint / Rationale</button>
+      </div>
+
+      <div class="quiz-actions">
+        <button class="btn-back" onclick="prevQ()">‹ Back</button>
+        <button class="btn-next" onclick="nextQ()">Next ›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD / STATS TAB -->
+  <section id="tab-leaderboard" class="hidden">
+    <div class="lb-card">
+      <div class="lb-title">Leaderboard</div>
+      <div class="podium" id="podium"></div>
+      <div id="rank-list"></div>
+    </div>
+  </section>
+
+  <!-- BANK TAB -->
+  <section id="tab-bank" class="hidden">
+    <input type="text" class="search-input" id="search-input" placeholder="Search 205 MCQs (PEEP, mannitol, lactulose, CRRT, MAP)..." oninput="renderBank()">
+    <div id="bank-list"></div>
+  </section>
+
+  <!-- BOOKMARKS TAB -->
+  <section id="tab-bookmarks" class="hidden">
+    <div class="section-head"><h2>Saved Questions</h2></div>
+    <div id="bm-list"></div>
+  </section>
+</div>
+
+<!-- FLOATING BOTTOM PILL DOCK -->
+<nav class="bottom-dock" aria-label="Primary Navigation">
+  <button class="dock-btn active" id="dock-home" onclick="showTab('home')" title="Home">🏠</button>
+  <button class="dock-btn" id="dock-leaderboard" onclick="showTab('leaderboard')" title="Leaderboard">🏆</button>
+  <button class="dock-btn" id="dock-bank" onclick="showTab('bank')" title="Question Bank">📋</button>
+  <button class="dock-btn" id="dock-bookmarks" onclick="showTab('bookmarks')" title="Saved">🔖</button>
+</nav>
+
+<script>
+const QUESTIONS = [{"cat": "ARF & ARDS", "q": "How is acute respiratory failure (ARF) defined in terms of PaO2 (hypoxemia)?", "opts": ["PaO2 of 50 mm Hg or less", "PaO2 of 60 mm Hg or less", "PaO2 of 70 mm Hg or less", "PaO2 of 80 mm Hg or less"], "a": 0, "exp": "ARF is defined as rapid onset of inadequate gas exchange demonstrated by hypoxemia with PaO2 ≤ 50 mm Hg (e.g., 45 mm Hg)."}, {"cat": "ARF & ARDS", "q": "Which arterial blood gas values define hypercapnic acute respiratory failure?", "opts": ["PaCO2 ≥ 50 mm Hg with pH ≤ 7.25", "PaCO2 ≥ 45 mm Hg with pH ≤ 7.35", "PaCO2 ≥ 40 mm Hg with pH ≤ 7.30", "PaCO2 ≥ 60 mm Hg with pH ≤ 7.40"], "a": 0, "exp": "Hypercapnic ARF is defined by PaCO2 of 50 mm Hg or greater accompanied by a pH of 7.25 or less."}, {"cat": "ARF & ARDS", "q": "Which of the following is NOT one of the three classifications of acute respiratory failure?", "opts": ["Acute metabolic respiratory failure", "Acute hypoxemic respiratory failure", "Acute hypercapnic respiratory failure", "Combined hypoxemic and hypercapnic respiratory failure"], "a": 0, "exp": "ARF is classified into: (1) acute hypoxemic, (2) acute hypercapnic (severe hypoventilation), and (3) combined hypoxemic and hypercapnic."}, {"cat": "ARF & ARDS", "q": "What are the most common early clinical findings in a patient developing acute respiratory failure?", "opts": ["Restlessness and confusion", "Bradypnea and hypothermia", "Jaundice and ascites", "Polyuria and polydipsia"], "a": 0, "exp": "The most common clinical findings in a patient developing acute respiratory failure are restlessness and confusion."}, {"cat": "ARF & ARDS", "q": "Acute hypercapnic respiratory failure is primarily caused by:", "opts": ["Hypoventilation of the alveoli", "Hyperventilation of the alveoli", "Increased oxygen diffusion", "Pulmonary vasodilation"], "a": 0, "exp": "Acute hypercapnic respiratory failure is caused by hypoventilation of the alveoli, evidenced by increased arterial CO2."}, {"cat": "ARF & ARDS", "q": "Which neurological sign is commonly associated with severe hypercapnia and presents as flapping tremors of the hands?", "opts": ["Asterixis", "Clonus", "Babinski sign", "Chvostek sign"], "a": 0, "exp": "Asterixis is a neurological sign commonly associated with severe hypercapnia and presents as flapping tremors of the hands/wrist."}, {"cat": "ARF & ARDS", "q": "Why can high levels of CO2 in hypercapnia cause somnolence or coma?", "opts": ["Changes in intracranial pressure from increased cerebral vasodilation", "Cerebral vasoconstriction reducing oxygen", "Hypoglycemia from liver failure", "Decreased blood viscosity"], "a": 0, "exp": "High CO2 levels cause somnolence (sleepiness) or coma due to changes in intracranial pressure resulting from increased cerebral vasodilation."}, {"cat": "ARF & ARDS", "q": "Electrolyte imbalances in hypercapnic respiratory failure occur in response to low pH and may lead to:", "opts": ["Cardiac dysrhythmias", "Hypothermia", "Elevated hemoglobin", "Increased urine output"], "a": 0, "exp": "Electrolyte imbalance occurring in response to low pH in hypercapnia may cause cardiac dysrhythmias."}, {"cat": "ARF & ARDS", "q": "Which of the following is a recognized CNS cause of acute hypercapnic respiratory failure?", "opts": ["Depression of the respiratory center by drugs or medulla disease", "Chronic iron deficiency anemia", "Peptic ulcer disease", "Acute cystitis"], "a": 0, "exp": "Causes of hypercapnia include depression of the respiratory center by drug or disease of the medulla, CNS infarction/trauma, spinal pathway abnormalities, and thoracic cage abnormalities."}, {"cat": "ARF & ARDS", "q": "Which symptom is described as the classical symptom of respiratory failure?", "opts": ["Dyspnea", "Hematuria", "Jaundice", "Epistaxis"], "a": 0, "exp": "Dyspnea is the classical symptom of respiratory failure."}, {"cat": "ARF & ARDS", "q": "What are the two cardinal (important and primary) symptoms of hypercapnia?", "opts": ["Dyspnea and headache", "Cyanosis and bradycardia", "Fever and chills", "Vomiting and diarrhea"], "a": 0, "exp": "Dyspnea and headache are the cardinal (important and primary) symptoms of hypercapnia."}, {"cat": "ARF & ARDS", "q": "Which eye finding in hypercapnia is caused by increased intracranial pressure (ICP)?", "opts": ["Papilledema (swelling of the optic disc)", "Cataracts", "Glaucoma", "Retinal detachment"], "a": 0, "exp": "Papilledema is swelling of the optic disc due to increased ICP, seen in hypercapnia."}, {"cat": "ARF & ARDS", "q": "Peripheral and conjunctival hyperemia (redness of the eye) is a clinical manifestation of:", "opts": ["Hypercapnia", "Hypocapnia", "Hypokalemia", "Hypothermia"], "a": 0, "exp": "Peripheral and conjunctival hyperemia (redness of the eye) is a clinical manifestation of hypercapnia."}, {"cat": "ARF & ARDS", "q": "Which of the following is NOT listed as a physical finding of hypoxemia?", "opts": ["Bradycardia and hypotension", "Cyanosis", "Restlessness, confusion, anxiety, delirium", "Tachypnea, tachycardia, hypertension"], "a": 0, "exp": "Symptoms of hypoxemia include dyspnea, cyanosis, restlessness/confusion/anxiety/delirium, tachypnea, tachycardia, hypertension, cardiac dysrhythmias, and tremor."}, {"cat": "ARF & ARDS", "q": "Acute respiratory distress syndrome (ARDS) is best described as:", "opts": ["A complex clinical syndrome with a high risk of mortality", "A single self-limiting viral disease", "A chronic obstructive airway disorder", "A benign pleural effusion"], "a": 0, "exp": "ARDS represents a complex clinical syndrome rather than a single disease process and carries a high risk of mortality."}, {"cat": "ARF & ARDS", "q": "What is a common direct condition that causes ARDS?", "opts": ["Pneumonia", "Osteoarthritis", "Migraine", "Appendicitis"], "a": 0, "exp": "Pneumonia is a common direct condition that causes ARDS."}, {"cat": "ARF & ARDS", "q": "What is the most characteristic clinical hallmark of ARDS?", "opts": ["Severe hypoxemia not corrected with supplemental oxygen", "Mild hypoxemia rapidly reversed with nasal cannula", "Isolated metabolic alkalosis", "Severe hypertension with bradycardia"], "a": 0, "exp": "The most characteristic feature of ARDS is severe (refractory) hypoxemia not corrected with supplemental oxygen."}, {"cat": "ARF & ARDS", "q": "How many criteria must be present to diagnose Systemic Inflammatory Response Syndrome (SIRS)?", "opts": ["Two or more criteria", "At least one criterion", "Three or more criteria", "All four criteria"], "a": 0, "exp": "SIRS is manifested by two or more of the established temperature, HR, RR/PaCO2, and WBC criteria."}, {"cat": "ARF & ARDS", "q": "Which temperature range meets SIRS criteria?", "opts": ["> 38°C (100.4°F) or < 36°C (96.8°F)", "> 39°C (102.2°F) or < 35°C (95°F)", "> 37.5°C or < 36.5°C", "> 40°C or < 34°C"], "a": 0, "exp": "SIRS temperature criterion is > 100.4°F (38°C) or < 96.8°F (36°C)."}, {"cat": "ARF & ARDS", "q": "Which heart rate meets SIRS criteria?", "opts": ["> 90 beats/min", "> 100 beats/min", "> 110 beats/min", "> 120 beats/min"], "a": 0, "exp": "A heart rate greater than 90 beats/min meets SIRS criteria."}, {"cat": "ARF & ARDS", "q": "Which respiratory rate or PaCO2 meets SIRS criteria?", "opts": ["RR > 20 breaths/min or PaCO2 < 32 mm Hg", "RR > 24 breaths/min or PaCO2 < 40 mm Hg", "RR > 30 breaths/min or PaCO2 > 50 mm Hg", "RR > 16 breaths/min or PaCO2 < 35 mm Hg"], "a": 0, "exp": "SIRS respiratory criterion is RR > 20 breaths/min or PaCO2 < 32 mm Hg."}, {"cat": "ARF & ARDS", "q": "Which white blood cell (WBC) count meets SIRS criteria?", "opts": ["> 12,000/mm³, < 4,000/mm³, or > 10% immature (band) forms", "> 10,000/mm³ or < 5,000/mm³", "> 15,000/mm³ or < 2,000/mm³", "> 20,000/mm³ or > 5% bands"], "a": 0, "exp": "SIRS WBC criterion is > 12,000 cells/mm³, < 4,000 cells/mm³, or > 10% immature (band) forms."}, {"cat": "ARF & ARDS", "q": "In lung-protective ventilation for ARDS, what is the recommended tidal volume?", "opts": ["Less than 6 mL/kg predicted body weight", "10 to 12 mL/kg actual body weight", "8 to 10 mL/kg ideal body weight", "12 to 15 mL/kg predicted body weight"], "a": 0, "exp": "Lung-protective ventilation limits ventilator-induced lung injury (VILI) using low tidal volumes (< 6 mL/kg PBW)."}, {"cat": "ARF & ARDS", "q": "What is the maximum recommended plateau pressure in lung-protective ventilation for ARDS?", "opts": ["30 cm H2O", "40 cm H2O", "20 cm H2O", "50 cm H2O"], "a": 0, "exp": "Lung-protective ventilation limits plateau pressures to 30 cm H2O."}, {"cat": "ARF & ARDS", "q": "Why is adequate PEEP used in ARDS mechanical ventilation?", "opts": ["To reduce the risk of high FiO2 and oxygen toxicity", "To decrease arterial oxygenation", "To eliminate the need for sedation", "To cause alveolar collapse"], "a": 0, "exp": "Adequate PEEP keeps alveoli open, reducing the need for high FiO2 and lowering the risk of oxygen toxicity."}, {"cat": "ARF & ARDS", "q": "What is the primary benefit of prone positioning in patients with ARDS?", "opts": ["Improves oxygenation, pulmonary gas exchange, and dorsal lung drainage", "Increases supine alveolar consolidation", "Decreases the need for airway protection", "Reduces risk of pressure injuries completely"], "a": 0, "exp": "Prone positioning improves oxygenation, pulmonary gas exchange, facilitates drainage in dorsal lung regions, and resolves consolidated dependent alveoli."}, {"cat": "ARF & ARDS", "q": "Which devices can be used to perform prone positioning in ARDS?", "opts": ["Patient's bed, Stryker frame, or Roto-Prone therapy system", "Wheelchair or Hoyer lift", "Trendelenburg table only", "CPAP mask"], "a": 0, "exp": "Prone positioning may be done in the patient's bed, using a Stryker frame, or a Roto-Prone therapy system."}, {"cat": "ARF & ARDS", "q": "Which high-risk complications occur during the prone positioning procedure?", "opts": ["Inadvertent extubation or line displacement", "Severe hypoglycemia", "Spontaneous bone fracture", "Acute appendicitis"], "a": 0, "exp": "Risks for inadvertent extubation or line displacement are high during the prone positioning procedure."}, {"cat": "ARF & ARDS", "q": "Which of the following interventions helps prevent VAP in patients with ARDS?", "opts": ["Inline suction catheters and subglottic suctioning ETT", "Keeping the head of bed completely flat (0°)", "Using open suction without gloves", "Routine oral alcohol mouthwash"], "a": 0, "exp": "VAP prevention includes inline suction catheters, subglottic suctioning ETTs, elevating HOB 30 degrees, and post-pyloric feeding tubes."}, {"cat": "ARF & ARDS", "q": "How do elevating the head of the bed 30° and post-pyloric feeding tube placement reduce VAP?", "opts": ["By reducing micro-aspiration", "By increasing gastric acidity", "By eliminating oral bacteria directly", "By lowering PaCO2"], "a": 0, "exp": "Elevating the HOB 30° and post-pyloric feeding tube placement reduce VAP by reducing micro-aspiration."}, {"cat": "ICP & Coma", "q": "What is the normal intracranial pressure (ICP)?", "opts": ["5–15 mm Hg", "15–25 mm Hg", "0–5 mm Hg", "20–30 mm Hg"], "a": 0, "exp": "Normal intracranial pressure (ICP) is 5–15 mm Hg."}, {"cat": "ICP & Coma", "q": "Poor neurological outcomes are notably associated with an ICP greater than:", "opts": ["20–25 mm Hg", "10–12 mm Hg", "12–15 mm Hg", "5–10 mm Hg"], "a": 0, "exp": "Poor outcomes are noted when ICP is > 20–25 mm Hg."}, {"cat": "ICP & Coma", "q": "What is the formula for calculating cerebral perfusion pressure (CPP)?", "opts": ["CPP = MAP − ICP", "CPP = ICP − MAP", "CPP = MAP + ICP", "CPP = SBP − DBP"], "a": 0, "exp": "Cerebral perfusion pressure (CPP) is calculated as MAP minus ICP (CPP = MAP − ICP)."}, {"cat": "ICP & Coma", "q": "CPP will be reduced under which of the following conditions?", "opts": ["Increased ICP, decreased MAP, or both", "Decreased ICP and increased MAP", "Increased SBP and normal ICP", "Normal MAP and low ICP"], "a": 0, "exp": "CPP decreases with an increase in ICP, a decrease in MAP, or both."}, {"cat": "ICP & Coma", "q": "Within what CPP range are autoregulatory mechanisms able to maintain parenchymal perfusion?", "opts": ["50–150 mm Hg", "20–50 mm Hg", "100–200 mm Hg", "10–40 mm Hg"], "a": 0, "exp": "Autoregulatory mechanisms maintain parenchymal perfusion within a CPP range of 50–150 mm Hg."}, {"cat": "ICP & Coma", "q": "Which statement accurately differentiates primary from secondary brain injury?", "opts": ["Primary is caused by the initial insult; secondary is caused by the body's response (e.g., edema)", "Primary is always reversible; secondary is never reversible", "Primary occurs days later; secondary occurs instantly", "Secondary only occurs from bacterial infection"], "a": 0, "exp": "Primary brain injury occurs through a specific insult (trauma/hemorrhage); secondary injury results from the body's inflammatory response and cerebral edema."}, {"cat": "ICP & Coma", "q": "Why does cerebral edema worsen rising ICP?", "opts": ["Because it occurs within the rigid box of the skull", "Because the skull expands easily", "Because it reduces CSF production", "Because it causes systemic hypotension"], "a": 0, "exp": "Because edema occurs within the rigid box of the skull, swelling exacerbates rising ICP and causes further hypoxic damage."}, {"cat": "ICP & Coma", "q": "When a patient's ICP reaches 24 mm Hg, what IV fluid therapy is indicated to reduce cerebral edema?", "opts": ["IV hypertonic saline", "IV D5W", "IV 0.45% normal saline", "Oral plain water"], "a": 0, "exp": "When ICP is 24 mm Hg, administer IV hypertonic saline to reduce cerebral edema and lower ICP."}, {"cat": "ICP & Coma", "q": "What is the target systolic blood pressure (SBP) for TBI patients aged 15–49 years or over 70 years?", "opts": ["≥ 110 mm Hg", "≥ 90 mm Hg", "≥ 100 mm Hg", "≥ 140 mm Hg"], "a": 0, "exp": "Patients aged 15–49 years or over 70 years with TBI should maintain SBP ≥ 110 mm Hg."}, {"cat": "ICP & Coma", "q": "What is the target SBP for TBI patients aged 50–69 years?", "opts": ["≥ 100 mm Hg", "≥ 110 mm Hg", "≥ 130 mm Hg", "≥ 85 mm Hg"], "a": 0, "exp": "Patients aged 50–69 years with TBI should maintain SBP ≥ 100 mm Hg."}, {"cat": "ICP & Coma", "q": "What is the target SBP in patients with spontaneous intracerebral hemorrhage?", "opts": ["130–140 mm Hg", "100–110 mm Hg", "160–180 mm Hg", "90–100 mm Hg"], "a": 0, "exp": "In spontaneous intracerebral hemorrhage, target SBP should be maintained between 130–140 mm Hg."}, {"cat": "ICP & Coma", "q": "When administering vasoconstricting drugs, what complication should the nurse monitor for?", "opts": ["Peripheral ischemia / reduced peripheral perfusion", "Hyperglycemia", "Jaundice", "Hyperactive bowel sounds"], "a": 0, "exp": "Vasoconstricting drugs can cause peripheral ischemia; nursing practice includes monitoring for signs of reduced peripheral perfusion."}, {"cat": "ICP & Coma", "q": "What concentration of hypertonic saline is commonly used as oncotic therapy for raised ICP?", "opts": ["2–5%", "0.45–0.9%", "10–20%", "0.1–0.2%"], "a": 0, "exp": "Commonly used oncotic solutions include mannitol and hypertonic saline (2–5%)."}, {"cat": "ICP & Coma", "q": "Which of the following is NOT one of the three mechanisms by which oncotic solutions reduce ICP?", "opts": ["Decreasing cerebral circulation", "Oncotic movement of water into the intravascular space", "Reduction of blood viscosity (thickness)", "Increase in cerebral circulation"], "a": 0, "exp": "Oncotic solutions reduce ICP by: (1) oncotic movement of water into the intravascular space, (2) reduction of blood viscosity, and (3) increase in cerebral circulation."}, {"cat": "ICP & Coma", "q": "In which patient population can the diuretic effect of mannitol be problematic?", "opts": ["Patients with hypovolemia", "Patients with hypertension", "Patients with diabetes", "Patients with hyperkalemia"], "a": 0, "exp": "Mannitol has a diuretic effect that can be problematic in patients with hypovolemia."}, {"cat": "ICP & Coma", "q": "How should the patient's head be aligned to optimize cerebral venous drainage and reduce ICP?", "opts": ["Neutral alignment (not tilted to either side)", "Turned sharply to the right", "Hyperextended backward", "Flexed tightly toward the chest"], "a": 0, "exp": "Keeping the patient's head in neutral alignment prevents compression of the jugular veins, optimizing cerebral venous drainage."}, {"cat": "ICP & Coma", "q": "At what angle should the head of the bed be elevated to assist gravity in venous drainage and reduce ICP?", "opts": ["20–30°", "0–5°", "60–90°", "45–60°"], "a": 0, "exp": "Keeping the bed at a 20–30° angle allows gravity to assist in venous drainage and reduce ICP."}, {"cat": "ICP & Coma", "q": "When is tilting the entire bed in a reverse Trendelenburg position appropriate for ICP management?", "opts": ["When clinical indication such as spinal injury dictates", "Only during meal times", "When the patient has hypotension", "Never"], "a": 0, "exp": "Clinical indication, such as presence or absence of spinal injury, dictates whether to raise the head of the bed or use reverse Trendelenburg."}, {"cat": "ICP & Coma", "q": "Why should endotracheal tube (ETT) ties around the head/neck be avoided in patients with elevated ICP?", "opts": ["They may compress the jugular veins and impede venous drainage", "They interfere with pulse oximetry", "They cause tooth decay", "They cause aspiration"], "a": 0, "exp": "ETT ties extending around the head may compress the jugular veins and impede cerebral venous drainage."}, {"cat": "ICP & Coma", "q": "How should the nurse secure an ETT in a patient with elevated ICP?", "opts": ["With adhesive fabric tape to the cheeks", "With tight circumferential neck ties", "With sutures to the neck", "Do not secure the ETT"], "a": 0, "exp": "Secure the ETT with adhesive fabric tape to the cheeks to minimize interference with cerebral venous drainage."}, {"cat": "ICP & Coma", "q": "How is the clinical diagnosis of a comatose state readily established?", "opts": ["Assessment of the level of consciousness (LOC)", "Serum potassium level", "Chest X-ray", "Urinalysis"], "a": 0, "exp": "The clinical diagnosis of coma is readily established by assessment of the LOC."}, {"cat": "ICP & Coma", "q": "If a profoundly comatose patient becomes responsive after receiving naloxone, what is the likely cause?", "opts": ["Opioid overdose", "Ischemic stroke", "Hepatic failure", "Bacterial meningitis"], "a": 0, "exp": "Opioid overdose is suspected when a comatose patient becomes responsive following emergent naloxone administration."}, {"cat": "ICP & Coma", "q": "Why are comatose patients at high risk for corneal drying and ulceration?", "opts": ["The blink reflex is often absent and eyelids may be flaccid/edematous", "Excessive tear production", "High intracranial pressure directly burns the cornea", "Frequent eye rubbing"], "a": 0, "exp": "In coma, the blink reflex is often absent and eyelids may remain open due to flaccidity or edema, leading to drying and ulceration."}, {"cat": "ICP & Coma", "q": "Which two eye care interventions protect the eyes in a comatose patient?", "opts": ["Instilling saline/methylcellulose lubricating drops and taping eyelids shut", "Applying dry gauze and leaving eyelids open", "Instilling alcohol drops and keeping lights bright", "Massaging the eyeballs every hour"], "a": 0, "exp": "Instill lubricating drops (saline or methylcellulose) and tape the eyelids closed to prevent corneal drying, ulceration, scarring, and blindness."}, {"cat": "MV Part 1", "q": "What is lung compliance?", "opts": ["The ability of the lungs to distend or stretch", "The speed of airflow through the trachea", "The amount of surfactant in the alveoli", "The ratio of oxygen to carbon dioxide"], "a": 0, "exp": "Compliance is the ability of the lungs to distend or stretch, often compared to a balloon."}, {"cat": "MV Part 1", "q": "What is the normal lung compliance in healthy individuals on a ventilator?", "opts": ["Around 100 mL/cm H2O", "Around 20–30 mL/cm H2O", "Around 50 mL/cm H2O", "Around 200 mL/cm H2O"], "a": 0, "exp": "Normal lung compliance is around 100 mL/cm H2O in healthy individuals on a ventilator."}, {"cat": "MV Part 1", "q": "What is the typical lung compliance range in diseased lungs such as ARDS or sarcoidosis?", "opts": ["20 to 30 mL/cm H2O", "80 to 100 mL/cm H2O", "50 to 70 mL/cm H2O", "120 to 150 mL/cm H2O"], "a": 0, "exp": "Diseased lungs (e.g., ARDS, sarcoidosis) have much lower compliance, ranging from 20 to 30 mL/cm H2O."}, {"cat": "MV Part 1", "q": "What is the currently recommended tidal volume (Vt) to avoid VILI/VALI?", "opts": ["5 to 8 mL/kg", "10 to 15 mL/kg", "12 to 18 mL/kg", "2 to 3 mL/kg"], "a": 0, "exp": "To avoid VILI/VALI from large Vt, a lower Vt of 5 to 8 mL/kg is recommended (previously 10 to 15 mL/kg was used)."}, {"cat": "MV Part 1", "q": "How is Minute Ventilation (MV) calculated?", "opts": ["MV = Respiratory Rate (RR) × Tidal Volume (VT)", "MV = FiO2 × PEEP", "MV = VT ÷ RR", "MV = MAP − ICP"], "a": 0, "exp": "Minute Ventilation (MV) = Respiratory Rate (RR) × Tidal Volume (VT)."}, {"cat": "MV Part 1", "q": "Why is intentional hyperventilation sometimes used in patients with head injury?", "opts": ["Decreases PaCO2 → respiratory alkalosis → cerebral vasoconstriction → reduces ICP", "Increases PaCO2 → cerebral vasodilation → increases ICP", "Increases PaO2 directly without affecting CO2", "Lowers body temperature"], "a": 0, "exp": "In head injury, hyperventilation decreases PaCO2, causing respiratory alkalosis and cerebral vasoconstriction, which reduces ICP."}, {"cat": "MV Part 1", "q": "Why should hyperventilation be avoided in COPD patients with chronically elevated PaCO2?", "opts": ["Rapid removal of CO2 can cause seizures", "It increases risk of pulmonary embolism", "It causes sudden hypertension", "It triggers anaphylaxis"], "a": 0, "exp": "In COPD patients, rapid CO2 removal from hyperventilation can cause seizures; PaCO2 should be restored toward baseline gradually."}, {"cat": "MV Part 1", "q": "When adjusting FiO2, what is the target oxygen saturation (SaO2) and corresponding PaO2?", "opts": ["SaO2 > 90% (PaO2 > 60 mm Hg)", "SaO2 > 80% (PaO2 > 45 mm Hg)", "SaO2 = 100% (PaO2 > 150 mm Hg)", "SaO2 > 85% (PaO2 > 50 mm Hg)"], "a": 0, "exp": "Adjust FiO2 to keep SaO2 above 90%, which corresponds to PaO2 > 60 mm Hg."}, {"cat": "MV Part 1", "q": "Using FiO2 greater than what percentage for more than 24 hours increases the risk of oxygen toxicity?", "opts": ["> 60%", "> 30%", "> 40%", "> 50%"], "a": 0, "exp": "Using FiO2 > 60% for more than 24 hours increases the risk of oxygen toxicity; aim to keep FiO2 ≤ 60%."}, {"cat": "MV Part 1", "q": "What is the primary function of Positive End-Expiratory Pressure (PEEP)?", "opts": ["Maintains lung pressure at end expiration to improve oxygenation and prevent alveolar collapse", "Decreases airway pressure during inspiration", "Eliminates carbon dioxide directly", "Replaces the need for humidification"], "a": 0, "exp": "PEEP maintains lung pressure at the end of expiration to keep alveoli open, improve oxygenation, and prevent alveolar collapse."}, {"cat": "MV Part 1", "q": "Which set of criteria indicates that PEEP level can be reduced?", "opts": ["PaO2 80–100 mm Hg, FiO2 ≤ 50%, hemodynamically stable, illness improving", "PaO2 < 50 mm Hg, FiO2 100%, hypotensive", "PaO2 60 mm Hg, FiO2 80%, unstable BP", "SpO2 82%, worsening chest X-ray"], "a": 0, "exp": "PEEP is reduced when PaO2 is 80–100 mm Hg, FiO2 is ≤ 50%, the patient is hemodynamically stable, and illness is stabilizing/improving."}, {"cat": "MV Part 1", "q": "By how much is PEEP typically increased per adjustment step?", "opts": ["2 to 5 cm H2O", "10 to 15 cm H2O", "0.5 to 1 cm H2O", "15 to 20 cm H2O"], "a": 0, "exp": "When caring for a patient on PEEP, PEEP level is usually increased by 2 to 5 cm H2O."}, {"cat": "MV Part 1", "q": "What side effects of PEEP require the nurse to reduce the PEEP level if they occur?", "opts": ["Hypotension and dysrhythmias", "Hypertension and fever", "Hyperglycemia and rash", "Constipation and nausea"], "a": 0, "exp": "Monitor for hypotension and dysrhythmias; if these side effects occur, PEEP should be reduced."}, {"cat": "MV Part 1", "q": "After increasing PEEP and confirming it is tolerated, how long should the patient stay on the new level while monitoring hemodynamics?", "opts": ["15 minutes", "2 minutes", "2 hours", "24 hours"], "a": 0, "exp": "If the new PEEP level is tolerated, let the patient stay on it for 15 minutes while continuing to watch hemodynamics."}, {"cat": "MV Part 1", "q": "What are the three main categories of positive pressure ventilation?", "opts": ["Volume, Pressure, and High-frequency ventilation", "Negative, Manual, and Automatic ventilation", "Invasive, Oral, and Nasal ventilation", "Continuous, Intermittent, and Nocturnal"], "a": 0, "exp": "Positive pressure ventilation categories are Volume Ventilation, Pressure Ventilation, and High-frequency Ventilation."}, {"cat": "MV Part 1", "q": "In a Pressure Ventilator, which parameter is fixed per breath and which is changeable?", "opts": ["Gas pressure (IP) is fixed; exhaled tidal volume is changeable", "Tidal volume is fixed; inspiratory pressure is changeable", "FiO2 is changeable; RR is absent", "PEEP is fixed; gas pressure is absent"], "a": 0, "exp": "In pressure ventilation, gas pressure (IP) is fixed per breath, while exhaled tidal volume varies with airway resistance and lung compliance."}, {"cat": "MV Part 1", "q": "Which volume mode delivers a mandatory rate and allows the patient to trigger full-volume breaths?", "opts": ["Assist-Control (A/C) mode", "SIMV mode", "CPAP mode", "BiPAP mode"], "a": 0, "exp": "In Assist-Control (A/C) mode, a mandatory rate is selected and if the patient breathes faster, they trigger the ventilator to receive a full-volume breath."}, {"cat": "MV Part 1", "q": "When is Assist-Control (A/C) mode most commonly used?", "opts": ["First intubated or too weak for spontaneous breathing (e.g., emerging from anesthesia)", "Only during final extubation", "For home sleep apnea therapy", "For mild asthma attacks"], "a": 0, "exp": "A/C mode fully supports a patient who is newly intubated or too weak to perform the work of spontaneous breathing."}, {"cat": "MV Part 1", "q": "In SIMV mode, what happens when the patient takes spontaneous extra breaths above the preset rate?", "opts": ["The extra breaths are spontaneous and their volume may differ from the set Vt", "The ventilator always gives a full preset volume", "The ventilator shuts off completely", "High-pressure alarm always sounds"], "a": 0, "exp": "In SIMV, patients take spontaneous extra breaths whose volume may differ from the set Vt; adding pressure support eases breathing."}, {"cat": "MV Part 1", "q": "Which volume mode is often used for weaning by slowly reducing ventilator breaths?", "opts": ["SIMV", "A/C", "PCV", "High-frequency oscillation"], "a": 0, "exp": "SIMV is often used for weaning: ventilator breaths are slowly reduced so the patient does more of the breathing."}, {"cat": "MV Part 1", "q": "In Pressure-Support Ventilation (PSV), what does the patient control?", "opts": ["Their own breathing rate, flow, and tidal volume", "Only the FiO2 percentage", "The preset inspiratory pressure", "The alarm limits"], "a": 0, "exp": "In PSV, the clinician predetermines the pressure, while the patient controls their own breathing rate, flow, and tidal volume."}, {"cat": "MV Part 1", "q": "In which patients should PSV be used with caution?", "opts": ["Patients with bronchospasm or reactive airway conditions", "Patients with normal lungs", "Post-op healthy adults", "Patients with mild dehydration"], "a": 0, "exp": "Use PSV with caution in patients with bronchospasm or reactive airway conditions because it could increase the work of breathing."}, {"cat": "MV Part 1", "q": "Why are sedation and neuromuscular blocking agents frequently used with PCV mode?", "opts": ["Patient-ventilator asynchrony causes profound drops in SaO2 and the mode feels 'unnatural'", "To lower urine output", "To increase fever", "To prevent oral ulcers"], "a": 0, "exp": "PCV feels 'unnatural' and patient-ventilator asynchrony can cause profound drops in SaO2, so sedation/paralysis is often needed."}, {"cat": "MV Part 1", "q": "What is the normal I:E (inspiratory:expiratory) ratio for most ventilators?", "opts": ["1:2 or 1:3", "1:1 or 4:1", "3:1 or 5:1", "1:10"], "a": 0, "exp": "Most ventilators use a short inspiratory time and long expiratory time (1:2 or 1:3) to promote venous return and passive air exit."}, {"cat": "MV Part 1", "q": "What inverse I:E ratio may be used in PCV mode for patients with severe ARDS and decreased compliance?", "opts": ["1:1 or 4:1", "1:4 or 1:5", "1:10", "1:2"], "a": 0, "exp": "In ARDS with decreased compliance and high barotrauma risk, PCV may use a long inspiratory / short expiratory ratio (1:1 or 4:1)."}, {"cat": "MV Part 1", "q": "When expiratory time is decreased in PCV, what must the nurse monitor for?", "opts": ["Hyperinflation, auto-PEEP, and hemodynamic status", "Hypoglycemia and jaundice", "Decreased white blood cells", "Hyperkalemia"], "a": 0, "exp": "As expiratory time decreases, monitor for hyperinflation, auto-PEEP, and compromised hemodynamic status."}, {"cat": "MV Part 1", "q": "How is CPAP used in non-intubated patients with obstructive sleep apnea (OSA)?", "opts": ["Nocturnal nasal/mask ventilation to prevent upper airway obstruction", "Emergency intubation during cardiac arrest", "Replacing oxygen tanks completely", "Delivering IV sedation"], "a": 0, "exp": "CPAP is used as nocturnal ventilation (nasal/mask) in OSA to keep the upper airway open, and as a weaning mode in intubated patients."}, {"cat": "MV Part 1", "q": "In BiPAP mode, what is the role of IPAP vs. EPAP?", "opts": ["IPAP (higher) improves ventilation/CO2 removal; EPAP (lower) keeps alveoli open/improves oxygenation", "IPAP lowers oxygen; EPAP causes CO2 retention", "Both deliver identical zero pressure", "EPAP is only used during suctioning"], "a": 0, "exp": "IPAP is higher pressure during inspiration for ventilation and CO2 removal; EPAP is lower pressure during expiration to keep alveoli open."}, {"cat": "MV Part 1", "q": "Which of the following is a primary indication for BiPAP?", "opts": ["COPD exacerbation with hypercapnic respiratory failure", "Cardiac arrest with no pulse", "Severe facial trauma with vomiting", "Complete airway obstruction"], "a": 0, "exp": "BiPAP is indicated for COPD exacerbation with hypercapnic respiratory failure, selected sleep apnea/hypoventilation, and post-extubation support."}, {"cat": "MV Part 1", "q": "Which of the following are complications of BiPAP?", "opts": ["Aspiration, skin breakdown, gastric distension, and air leaks", "Cirrhosis, ascites, and jaundice", "Renal calculi and hematuria", "Deep vein thrombosis and gout"], "a": 0, "exp": "Complications of BiPAP include aspiration, skin breakdown, gastric distension, and air leaks."}, {"cat": "MV Part 1", "q": "How often should nursing or respiratory therapists perform routine ventilator checks?", "opts": ["Every 2 to 4 hours", "Every 12 hours", "Once per day", "Every 48 hours"], "a": 0, "exp": "Nursing or respiratory therapists perform ventilator checks every 2 to 4 hours."}, {"cat": "MV Part 1", "q": "What do low-pressure ventilator alarms warn of?", "opts": ["Ventilator disconnection or circuit leaks", "Kinked tubing or secretions", "Patient biting the ETT", "Pneumothorax"], "a": 0, "exp": "Low-pressure alarms warn of ventilator disconnection or circuit leaks."}, {"cat": "MV Part 1", "q": "If a high-pressure alarm sounds suddenly due to increased dynamic pressure, what should be evaluated?", "opts": ["Pneumothorax and chest radiograph for ETT placement (may be too high)", "Disconnected tubing", "Adding cold water to the humidifier", "FiO2 drift"], "a": 0, "exp": "If dynamic pressure increases suddenly, evaluate for pneumothorax and check chest radiograph for ETT placement."}, {"cat": "MV Part 1", "q": "When ventilator tubing is filled with water causing a high-pressure alarm, what is the correct nursing action?", "opts": ["Empty water into a receptacle; do NOT drain back into the humidifier", "Drain water back into the humidifier", "Turn off the alarm permanently", "Increase the tidal volume"], "a": 0, "exp": "Empty condensation water into a receptacle and never drain it back into the humidifier."}, {"cat": "MV Part 1", "q": "What causes a ventilator heater alarm when no settings were changed?", "opts": ["Adding cold water to the humidifier", "Circuit disconnection", "Patient biting the ETT", "Pneumothorax"], "a": 0, "exp": "Adding cold water to the humidifier triggers the heater alarm; the appropriate action is to wait."}, {"cat": "MV Part 1", "q": "What is the appropriate action for ventilator-related hypoxemia caused by FiO2 drift?", "opts": ["Check the ventilator with an oxygen analyzer", "Empty water from the tubing", "Decrease the respiratory rate", "Give a beta-agonist"], "a": 0, "exp": "For ventilator-related hypoxemia caused by FiO2 drift, check the ventilator with an oxygen analyzer."}, {"cat": "MV Part 2", "q": "When is pneumonia classified as Ventilator-Associated Pneumonia (VAP)?", "opts": ["Hospital-acquired pneumonia after ≥ 48 hours of mechanical ventilation", "Pneumonia present before hospital admission", "Pneumonia occurring within 6 hours of intubation", "Community-acquired pneumonia"], "a": 0, "exp": "VAP is hospital-acquired pneumonia in a patient mechanically ventilated (via ETT or tracheostomy) for at least 48 hours."}, {"cat": "MV Part 2", "q": "Which chest X-ray finding supports a suspicion of VAP?", "opts": ["New or progressive and persistent infiltrates", "Completely clear lung fields", "Isolated rib fracture", "Elevated hemidiaphragm alone"], "a": 0, "exp": "VAP is suspected with new or progressive and persistent infiltrates on chest radiograph, temp > 100.4°F (38°C), leukocytosis, and ≥2 clinical signs."}, {"cat": "MV Part 2", "q": "How often should teeth be brushed in oral care for ventilated patients?", "opts": ["At least every 8 hours", "Once every 24 hours", "Once every 48 hours", "Only before extubation"], "a": 0, "exp": "Oral care protocol includes brushing teeth at least every 8 hours, antimicrobial alcohol-free mouthwash, water-based moisturizer, and chlorhexidine rinse."}, {"cat": "MV Part 2", "q": "Which oral rinse is specifically recommended to prevent VAP?", "opts": ["Chlorhexidine oral rinse (alcohol-free)", "Hydrogen peroxide", "Saline only", "Iodine solution"], "a": 0, "exp": "Use chlorhexidine oral rinse and an antimicrobial, alcohol-free mouthwash to prevent VAP."}, {"cat": "MV Part 2", "q": "To what angle should the HOB be elevated during enteral feeding to prevent VAP (unless contraindicated)?", "opts": ["30–45 degrees", "0–10 degrees", "15 degrees", "90 degrees"], "a": 0, "exp": "Elevate the head of the bed 30–45 degrees during enteral feeding unless contraindicated."}, {"cat": "MV Part 2", "q": "If endotracheal and gastric tubes are needed for more than 3 days, what action reduces sinusitis risk?", "opts": ["Switch to an oral tube", "Keep nasal tubes in place for 2 weeks", "Stop all enteral feeding", "Increase cuff pressure to 40 mm Hg"], "a": 0, "exp": "Switch to an oral tube if endotracheal and gastric tubes are needed > 3 days to reduce sinusitis risk."}, {"cat": "MV Part 2", "q": "What are the immediate reportable signs of sinusitis in a ventilated patient?", "opts": ["Fever and purulent nasal drainage", "Mild headache only", "Coughing after suctioning", "Dry lips"], "a": 0, "exp": "Report signs of sinusitis (fever, purulent nasal drainage) immediately because sinusitis can lead to bacteremia and sepsis."}, {"cat": "MV Part 2", "q": "What is the purpose of an ETT with a CASS (subglottic suction) port?", "opts": ["Removes pooled secretions above the cuff to reduce VAP incidence", "Measures arterial blood pressure", "Delivers enteral nutrition", "Monitors core temperature"], "a": 0, "exp": "Using an ETT with a CASS port removes subglottic secretions above the cuff and reduces VAP incidence during the first week."}, {"cat": "MV Part 2", "q": "Which of the following is NOT part of the ARDSNet lung-protective protocol?", "opts": ["Tidal volume of 10–12 mL/kg ideal body weight", "Plateau pressures < 30 cm H2O", "FiO2 reduced to 50%", "Tidal volume 5–6 mL/kg ideal body weight or less"], "a": 0, "exp": "ARDSNet protocol requires PP < 30 cm H2O, FiO2 reduced to 50%, Vt 5–6 mL/kg IBW or less, and PEEP maintained."}, {"cat": "MV Part 2", "q": "What causes VALI and VILI during prolonged mechanical ventilation?", "opts": ["High levels of oxygen, high volumes (volutrauma), and high pressures", "Low PEEP and low FiO2", "Oral chlorhexidine rinse", "Turning the patient every 2 hours"], "a": 0, "exp": "Prolonged high oxygen, high volumes (volutrauma), and high pressures lead to loss of surfactant and alveolar inflammation."}, {"cat": "MV Part 2", "q": "How is hypotension from decreased cardiac output on mechanical ventilation typically managed first?", "opts": ["Increasing fluids to correct relative hypovolemia (vasopressors if needed)", "Stopping all IV fluids", "Placing the patient flat with legs lowered", "Increasing FiO2 to 100%"], "a": 0, "exp": "Increasing fluids to correct relative hypovolemia usually treats hypotension; vasopressors may be needed."}, {"cat": "MV Part 2", "q": "Why is maintaining an adequate bowel elimination pattern important in ventilated patients?", "opts": ["To prevent abdominal distention that impinges on diaphragmatic excursion", "To reduce skin breakdown", "To lower blood glucose", "To prevent sinusitis"], "a": 0, "exp": "Abdominal distention from GI hypomotility/ileus can impinge on diaphragmatic excursion and impair ventilation."}, {"cat": "MV Part 2", "q": "What should the nurse do before and after each endotracheal suction pass?", "opts": ["Hyperoxygenate and hyperventilate the patient", "Instill 20 mL of cold saline", "Turn off the ventilator alarm", "Deflate the ETT cuff"], "a": 0, "exp": "Hyperoxygenate and hyperventilate before and after each suction pass to prevent hypoxemia."}, {"cat": "MV Part 2", "q": "How often should airway pressures be monitored in a ventilated patient?", "opts": ["Every 1 to 2 hours and after suctioning", "Every 8 hours", "Once per shift", "Once daily"], "a": 0, "exp": "Monitor airway pressures every 1 to 2 hours and after suctioning."}, {"cat": "MV Part 2", "q": "What is the maximum safe ETT cuff pressure by manometer?", "opts": ["Less than 25 mm Hg", "Less than 50 mm Hg", "Greater than 35 mm Hg", "Between 40 and 60 mm Hg"], "a": 0, "exp": "Inflate the cuff using minimal leak technique or pressure less than 25 mm Hg by manometer."}, {"cat": "MV Part 2", "q": "How often should ETT position be evaluated on chest radiograph?", "opts": ["Daily", "Once a week", "Every hour", "Only at admission"], "a": 0, "exp": "Evaluate ETT position on chest radiograph daily and note/record the 'cm' line at the lip or teeth."}, {"cat": "MV Part 2", "q": "What is an acceptable PaO2/FiO2 ratio for formal assessment of ventilator liberation?", "opts": ["> 150 to 200 mm Hg", "< 100 mm Hg", "50 to 80 mm Hg", "Exactly 100 mm Hg"], "a": 0, "exp": "Formal liberation assessment requires PaO2/FiO2 > 150 to 200 mm Hg on low PEEP (5–8 cm H2O or less) and pH ≥ 7.25."}, {"cat": "MV Part 2", "q": "How long should a successful Spontaneous Breathing Trial (SBT) last to prompt consideration for permanent discontinuation?", "opts": ["30 to 120 minutes", "5 minutes", "12 hours", "48 hours"], "a": 0, "exp": "SBT tolerance lasting 30 to 120 minutes should prompt consideration for permanent ventilator discontinuation."}, {"cat": "MV Part 2", "q": "If a patient fails an SBT, when should the next SBT be attempted (once the cause is reversed)?", "opts": ["Every 24 hours", "Every 15 minutes", "Every 7 days", "Never"], "a": 0, "exp": "After reversing the cause of failure, if the patient meets SBT criteria, SBTs should be performed every 24 hours."}, {"cat": "MV Part 2", "q": "In Short-Term Ventilation Readiness Criteria, what is the minimum required hematocrit?", "opts": ["> 25%", "> 40%", "> 15%", "> 35%"], "a": 0, "exp": "Box 25-18 readiness criteria require hematocrit > 25%."}, {"cat": "MV Part 2", "q": "In Short-Term Ventilation Readiness Criteria, what is the acceptable core temperature range?", "opts": ["> 36°C and < 39°C", "37°C to 41°C", "34°C to 36°C", "38°C to 40°C"], "a": 0, "exp": "Readiness criteria require core temperature more than 36°C and less than 39°C."}, {"cat": "MV Part 2", "q": "In Short-Term Ventilation Readiness Criteria, what are the oxygenation thresholds?", "opts": ["SaO2 > 90% on FiO2 ≤ 40% and PEEP ≤ 5", "SaO2 > 85% on FiO2 60% and PEEP 10", "SaO2 100% on FiO2 100%", "PaO2 > 120 mm Hg on PEEP 15"], "a": 0, "exp": "Readiness requires SaO2 > 90% on FiO2 ≤ 40% and PEEP ≤ 5 cm H2O."}, {"cat": "MV Part 2", "q": "During short-term weaning intervention, to what level is PSV gradually reduced?", "opts": ["10 cm H2O or less", "25 cm H2O", "20 cm H2O", "0 cm H2O immediately"], "a": 0, "exp": "Wean PSV gradually as tolerated to 10 cm H2O or less; if tolerated for at least 2 hours, extubate if criteria met."}, {"cat": "MV Part 2", "q": "What respiratory rate defines 'rest' settings after failing a short-term weaning trial?", "opts": ["Consistent RR < 20 breaths/min", "RR 30 breaths/min", "RR 35 breaths/min", "RR 40 breaths/min"], "a": 0, "exp": "Return to rest settings providing a consistent respiratory rate of less than 20 breaths/min."}, {"cat": "MV Part 2", "q": "Which of the following is a STOP criterion during a weaning trial?", "opts": ["Sustained RR > 35 breaths/min", "SaO2 of 96%", "Tidal volume of 7 mL/kg", "HR unchanged from baseline"], "a": 0, "exp": "Stop weaning if: RR > 35/min, SaO2 < 90%, Vt ≤ 5 mL/kg, MV > 200 mL/kg/min, HR >20% change, or SBP >180 or <90 mm Hg."}, {"cat": "MV Part 2", "q": "Which SBP values require immediately stopping a weaning trial?", "opts": ["SBP > 180 mm Hg or < 90 mm Hg", "SBP 120–140 mm Hg", "SBP 110–150 mm Hg", "SBP 100–160 mm Hg"], "a": 0, "exp": "Stop the weaning trial if SBP > 180 mm Hg or < 90 mm Hg."}, {"cat": "MV Part 2", "q": "Which minute ventilation value is a STOP criterion for weaning?", "opts": ["Sustained MV > 200 mL/kg/min", "MV 100 mL/kg/min", "MV 80 mL/kg/min", "MV 50 mL/kg/min"], "a": 0, "exp": "Stop weaning if sustained minute ventilation exceeds 200 mL/kg/min."}, {"cat": "MV Part 2", "q": "Which heart rate change is a STOP criterion for weaning?", "opts": ["Sustained HR > 20% higher or lower than baseline", "HR 5% higher than baseline", "HR 10% lower than baseline", "HR unchanged"], "a": 0, "exp": "Stop weaning if sustained HR is > 20% higher or lower than baseline."}, {"cat": "MV Part 2", "q": "If a patient fails the second short-term wean trial, what is the next step?", "opts": ["Return to rest settings and use a long-term ventilation weaning approach", "Extubate immediately anyway", "Increase FiO2 to 100% permanently", "Discharge the patient"], "a": 0, "exp": "If the second short-term trial fails, return to rest settings and transition to a long-term ventilation weaning approach."}, {"cat": "MV Part 2", "q": "Patients who remain on a ventilator for more than how many hours typically require long-term weaning?", "opts": ["More than 72 hours", "More than 6 hours", "More than 12 hours", "More than 24 hours"], "a": 0, "exp": "Patients on a ventilator > 72 hours or who fail short-term weaning require a long-term weaning approach."}, {"cat": "MV Part 2", "q": "In long-term weaning, how long may a patient be rested on the ventilator after failing a trial?", "opts": ["Up to 24 hours", "10 minutes", "30 minutes", "1 hour"], "a": 0, "exp": "During long-term weaning, after failing a trial, rest the patient on the ventilator up to 24 hours for muscle recovery."}, {"cat": "MV Part 2", "q": "How many daily weaning trials is the goal in long-term ventilation liberation?", "opts": ["2 to 3 daily trials", "1 trial per week", "10 trials per day", "1 trial every 48 hours"], "a": 0, "exp": "The goal is 2 to 3 daily weaning trials without exhausting the patient, resting between trials and overnight."}, {"cat": "MV Part 2", "q": "By how much should PSV be lowered and trial time increased per trial in long-term liberation?", "opts": ["Lower PSV by 2–4 cm H2O; increase time by 1–2 hours", "Lower PSV by 10 cm H2O; increase time by 6 hours", "Lower PSV by 1 cm H2O; decrease time", "Keep PSV constant forever"], "a": 0, "exp": "Gradually lower PSV by 2–4 cm H2O per trial and increase trial duration by 1–2 hours per trial."}, {"cat": "MV Part 2", "q": "How many hours of nocturnal rest at ventilator settings (RR < 20/min) are provided nightly in long-term weaning?", "opts": ["At least 6 hours nightly", "At least 1 hour nightly", "At least 16 hours nightly", "None"], "a": 0, "exp": "Provide nocturnal rest at ventilator settings (rate < 20 breaths/min) for at least 6 hours nightly."}, {"cat": "MV Part 2", "q": "Before switching to CPAP (5 cm H2O) or tracheostomy collar in long-term weaning, settings should be:", "opts": ["FiO2 ≤ 40%, PSV ≤ 10 cm H2O, PEEP ≤ 5 cm H2O", "FiO2 60%, PSV 20, PEEP 10", "FiO2 100%, PSV 15, PEEP 8", "FiO2 50%, PSV 12, PEEP 10"], "a": 0, "exp": "Reduce settings until FiO2 ≤ 40%, PSV ≤ 10 cm H2O, and PEEP ≤ 5 cm H2O, then switch to CPAP 5 cm H2O or trach collar."}, {"cat": "MV Part 2", "q": "On a tracheostomy collar, how many hours per day must the patient tolerate before considering > 24 hours off the ventilator?", "opts": ["18 hours/day", "4 hours/day", "8 hours/day", "12 hours/day"], "a": 0, "exp": "Increase trach collar time by 1–2 hours/trial until reaching 18 hours/day without distress."}, {"cat": "MV Part 2", "q": "When is ventilator weaning considered officially successful?", "opts": ["Spontaneous ventilation (extubated or trach collar) for at least 24 hours", "After 30 minutes off the vent", "After 2 hours off the vent", "After 6 hours off the vent"], "a": 0, "exp": "Weaning is considered successful once the patient achieves spontaneous ventilation for at least 24 hours."}, {"cat": "MV Part 2", "q": "Which of the following is an urgent reason for intubation in short-term ventilation?", "opts": ["Airway swelling from acute inhalation injury", "Scheduled manicure", "Mild tension headache", "Uncomplicated UTI"], "a": 0, "exp": "Urgent reasons include TBI, pulmonary distress, airway swelling (inhalation injury), and significant mental status change."}, {"cat": "Liver & DIC", "q": "What is the recommended daily caloric intake for a patient with acute liver failure to prevent catabolism?", "opts": ["30–35 kcal/kg/day", "10–15 kcal/kg/day", "50–60 kcal/kg/day", "5–10 kcal/kg/day"], "a": 0, "exp": "Provide 30–35 kcal/kg/day to prevent catabolism and maintain strength."}, {"cat": "Liver & DIC", "q": "What is the recommended protein intake during acute hepatic encephalopathy?", "opts": ["Moderate restriction (≈ 1 g/kg/day), gradually increased as ammonia normalizes", "Completely zero protein forever", "High protein (3 g/kg/day)", "Unlimited red meat"], "a": 0, "exp": "Protein is moderately restricted (≈ 1 g/kg/day) during acute encephalopathy and increased gradually as ammonia normalizes."}, {"cat": "Liver & DIC", "q": "What daily sodium restriction helps control ascites and edema in acute liver failure?", "opts": ["≈ 2 g/day", "≈ 10 g/day", "≈ 6 g/day", "≈ 0.1 g/day"], "a": 0, "exp": "Sodium is restricted to approximately 2 g/day to control ascites and edema."}, {"cat": "Liver & DIC", "q": "Which vitamins should be supplemented in acute liver failure due to malabsorption and impaired storage?", "opts": ["Vitamins A, D, E, K, and B-complex", "Vitamin C only", "Vitamin K only", "No vitamins"], "a": 0, "exp": "Supplement with fat-soluble vitamins A, D, E, K and B-complex."}, {"cat": "Liver & DIC", "q": "When a patient with hepatic failure becomes disoriented and confused, which medication should be administered?", "opts": ["Lactulose", "Morphine", "Diazepam", "Alcohol"], "a": 0, "exp": "Administer lactulose when a patient with hepatic failure becomes disoriented and confused (hepatic encephalopathy)."}, {"cat": "Liver & DIC", "q": "How should medications be dosed in a patient with hepatic failure?", "opts": ["Use the lowest effective dose", "Use double the standard dose", "Give all drugs IM", "Use high-dose sedatives"], "a": 0, "exp": "Use the lowest effective dose when giving medications to a patient with hepatic failure."}, {"cat": "Liver & DIC", "q": "Which medication classes should be avoided in hepatic failure?", "opts": ["Sedatives and narcotics (and alcohol)", "Lactulose and vitamins", "Soft diets", "Water-based moisturizers"], "a": 0, "exp": "Sedatives, narcotics, and alcohol should be avoided completely in hepatic failure."}, {"cat": "Liver & DIC", "q": "Which neurologic findings indicate developing altered mental status in liver failure?", "opts": ["Asterixis and headache (plus changes in LOC)", "Normal speech and alert mood", "Improved memory", "Hyperactive reflexes alone"], "a": 0, "exp": "Evaluate neurologic status, LOC, asterixis, and headache—all signs of developing altered mental status."}, {"cat": "Liver & DIC", "q": "What hematologic sign indicates hepatic failure?", "opts": ["Easy bruising and bleeding tendency", "Severe polycythemia", "Elevated platelets", "Rapid clotting"], "a": 0, "exp": "Easy bruising and bleeding tendency are key hematologic signs of hepatic failure."}, {"cat": "Liver & DIC", "q": "If a patient with liver failure becomes confused, what immediate safety measure should the nurse implement?", "opts": ["Fall and safety precautions", "Restrain all four limbs", "Leave side rails down", "Discharge home"], "a": 0, "exp": "When a patient with liver failure becomes confused, implement fall and safety precautions."}, {"cat": "Liver & DIC", "q": "Which bleeding precautions are appropriate in acute liver failure?", "opts": ["Use a soft toothbrush and avoid IM injections", "Use a hard toothbrush and give IM injections daily", "Perform frequent rectal temperatures", "Administer aspirin"], "a": 0, "exp": "Implement bleeding precautions: soft toothbrush, avoid IM injections, monitor gums/stool/bruising."}, {"cat": "Liver & DIC", "q": "How is fluid retention monitored in acute liver failure?", "opts": ["Measure abdominal girth and daily weight", "Check pupil size", "Measure height weekly", "Check blood type daily"], "a": 0, "exp": "Measure abdominal girth and daily weight to monitor fluid retention (ascites/edema)."}, {"cat": "Liver & DIC", "q": "Which of the following is a bleeding manifestation of Disseminated Intravascular Coagulation (DIC)?", "opts": ["Oozing from venipuncture/IV/injection sites, petechiae, purpura, ecchymoses", "Decreased urine output from renal microthrombi", "Cyanosis of digits", "Pulmonary microemboli"], "a": 0, "exp": "Bleeding manifestations of DIC include oozing from puncture sites, petechiae, purpura, ecchymoses, mucosal/gum/GI bleeding, hematuria, hemoptysis, hematemesis."}, {"cat": "Liver & DIC", "q": "What causes decreased urine output as a thrombotic manifestation of DIC?", "opts": ["Renal microthrombi", "Excessive diuretic therapy", "High fluid intake", "Bladder infection"], "a": 0, "exp": "Decreased urine output in DIC results from renal microthrombi."}, {"cat": "Liver & DIC", "q": "What causes respiratory distress as a thrombotic manifestation of DIC?", "opts": ["Pulmonary microemboli", "Asthma attack", "Vocal cord polyp", "Pneumothorax"], "a": 0, "exp": "Respiratory distress in DIC is caused by pulmonary microemboli."}, {"cat": "Liver & DIC", "q": "Cyanosis and ischemic tissue necrosis in digits or extremities in DIC indicate:", "opts": ["Impaired tissue perfusion from microvascular clots", "Excessive oxygen therapy", "Allergic rash", "Fluid overload"], "a": 0, "exp": "Thrombotic manifestations include cyanosis and ischemic tissue necrosis in digits/extremities from microvascular clot formation."}, {"cat": "Liver & DIC", "q": "When a patient with DIC begins bleeding from an IV site, for how long should the nurse apply pressure?", "opts": ["At least 15–30 minutes", "1–2 minutes", "30 seconds", "3–5 minutes"], "a": 0, "exp": "Apply direct pressure to all puncture sites for at least 15–30 minutes when bleeding occurs."}, {"cat": "Liver & DIC", "q": "Which temperature measurement route should be avoided in patients with DIC?", "opts": ["Rectal temperatures (and suppositories)", "Oral temperatures", "Axillary temperatures", "Temporal artery"], "a": 0, "exp": "Avoid rectal temperatures and suppositories in DIC to prevent mucosal bleeding."}, {"cat": "Liver & DIC", "q": "What meal pattern is best tolerated in acute liver failure?", "opts": ["Small, frequent meals with soft texture and minimal fat", "Two large high-fat meals per day", "Raw crunchy foods once daily", "High-sodium canned soups"], "a": 0, "exp": "Small, frequent meals with soft texture and minimal fat improve tolerance."}, {"cat": "Liver & DIC", "q": "What are the three main blood-borne bleeding signs from tracts in DIC?", "opts": ["Hematuria, hemoptysis, and hematemesis", "Polyuria, polydipsia, polyphagia", "Dysuria, urgency, frequency", "Epistaxis, tinnitus, vertigo"], "a": 0, "exp": "Bleeding manifestations include hematuria (urine), hemoptysis (lungs), and hematemesis (GI)."}, {"cat": "Renal & CRRT", "q": "How is Acute Kidney Injury (AKI) distinguished from Chronic Kidney Disease (CKD)?", "opts": ["AKI happens suddenly over hours/days and may recover; CKD lasts > 3 months and is slow/progressive", "AKI always lasts > 3 months; CKD recovers overnight", "CKD is caused only by infection", "AKI never occurs in hospitals"], "a": 0, "exp": "AKI occurs suddenly over hours/days and may recover; CKD involves kidney damage for > 3 months and develops slowly."}, {"cat": "Renal & CRRT", "q": "What are the two major causes of Chronic Kidney Disease (CKD)?", "opts": ["Hypertension and diabetes", "Asthma and eczema", "Appendicitis and hernia", "Migraine and anemia"], "a": 0, "exp": "Conditions like hypertension and diabetes are major causes of CKD."}, {"cat": "Renal & CRRT", "q": "What is the key early warning sign (red flag) of Acute Kidney Injury (AKI)?", "opts": ["Urine output < 0.5 mL/kg/hour for more than 2 hours", "Urine output > 2 mL/kg/hour", "Mild ankle swelling only", "Increased thirst"], "a": 0, "exp": "A drop in urine output < 0.5 mL/kg/hour for more than 2 hours is a red flag early warning sign of AKI."}, {"cat": "Renal & CRRT", "q": "For a 70 kg adult, urine output < 0.5 mL/kg/hour equals less than how many mL/hour?", "opts": ["< 35 mL/hour", "< 70 mL/hour", "< 100 mL/hour", "< 15 mL/hour"], "a": 0, "exp": "70 kg × 0.5 mL/kg/hour = 35 mL/hour."}, {"cat": "Renal & CRRT", "q": "Untreated AKI can lead to which life-threatening electrolyte imbalance causing cardiac arrest?", "opts": ["Hyperkalemia", "Hypocalcemia", "Hypernatremia", "Hypomagnesemia"], "a": 0, "exp": "Untreated AKI causes severe metabolic acidosis and high potassium (hyperkalemia), risking dangerous heart rhythms and cardiac arrest."}, {"cat": "Renal & CRRT", "q": "What is the pathophysiology of pre-renal AKI?", "opts": ["Decreased perfusion (reduced blood flow) to the kidneys", "Direct damage to renal parenchyma", "Obstruction of the ureters", "Autoimmune destruction"], "a": 0, "exp": "Pre-renal AKI centers on the kidney's response to decreased perfusion (e.g., hypovolemia, cardiovascular failure)."}, {"cat": "Renal & CRRT", "q": "In pre-renal AKI related to dehydration, what physical assessment findings may be present?", "opts": ["Poor skin integrity and reduced jugular venous distention", "Bounding pulses and JVD", "Crackles in all lung fields", "Ascites and jaundice"], "a": 0, "exp": "In dehydration-related pre-renal AKI, assessment may show poor skin integrity and reduced jugular venous distention."}, {"cat": "Renal & CRRT", "q": "What is the most common hospital-acquired form of intrarenal AKI?", "opts": ["Acute tubular necrosis (ATN)", "Kidney stones", "Polycystic kidney disease", "Urinary tract infection"], "a": 0, "exp": "Acute tubular necrosis (ATN) is the most common hospital-acquired form of intrarenal AKI."}, {"cat": "Renal & CRRT", "q": "Which urine output defines an oliguric state?", "opts": ["< 400 mL/day", "< 1000 mL/day", "< 1500 mL/day", "< 2000 mL/day"], "a": 0, "exp": "Oliguria is defined as urine output less than 400 mL/day."}, {"cat": "Renal & CRRT", "q": "In sustained oliguria (< 400 mL/day), how should fluid intake be restricted to prevent fluid overload?", "opts": ["Previous day's urine output + 500 to 800 mL", "Previous day's urine output + 2000 mL", "0 mL total", "Unlimited oral fluids"], "a": 0, "exp": "Restrict fluid intake to the previous day's urine output plus 500–800 mL to replace insensible losses."}, {"cat": "Renal & CRRT", "q": "What is the typical initial IV dose of furosemide in AKI?", "opts": ["20–100 mg IV (usually every 6 hours)", "5 mg IV once daily", "500 mg IV every hour", "1–2 mg IV"], "a": 0, "exp": "Furosemide is typically given every 6 hours with an initial IV dose of 20–100 mg."}, {"cat": "Renal & CRRT", "q": "If urine output response to IV furosemide is inadequate within 1 hour, what is done?", "opts": ["Double the dose and reassess", "Discontinue all diuretics", "Switch to plain water", "Wait 48 hours"], "a": 0, "exp": "If response is inadequate within 1 hour, double the dose and reassess; refractory cases may need a continuous drip."}, {"cat": "Renal & CRRT", "q": "Why might a thiazide diuretic (e.g., chlorothiazide) be combined with furosemide?", "opts": ["To produce a synergistic diuretic effect in resistant cases", "To neutralize furosemide", "To raise potassium levels", "To prevent urination"], "a": 0, "exp": "Combining a thiazide diuretic with furosemide creates a synergistic diuretic effect."}, {"cat": "Renal & CRRT", "q": "Which vascular access is used for AKI requiring immediate hemodialysis or CRRT?", "opts": ["Temporary central venous catheter (IJ, subclavian, or femoral)", "Arteriovenous (AV) fistula", "Peripheral 24G IV", "Arteriovenous graft"], "a": 0, "exp": "A temporary central catheter can be used immediately for AKI requiring urgent hemodialysis or CRRT."}, {"cat": "Renal & CRRT", "q": "Which dialysis access is preferred for permanent chronic hemodialysis?", "opts": ["Arteriovenous (AV) fistula", "Temporary femoral catheter", "Peripheral IV line", "Subcutaneous port"], "a": 0, "exp": "The AV fistula has the lowest complication rate, longest lifespan, and best blood flow, though it takes weeks to months to mature."}, {"cat": "Renal & CRRT", "q": "If a nurse assesses an AV fistula and feels NO thrill, what does this indicate?", "opts": ["The fistula has thrombosed or blocked", "The fistula is healthy and mature", "Blood pressure is elevated", "The patient needs more potassium"], "a": 0, "exp": "Assess patency by listening for a bruit and feeling for a thrill; absence of a thrill means the fistula has thrombosed or blocked."}, {"cat": "Renal & CRRT", "q": "Which actions must be AVOIDED on an AV fistula access arm?", "opts": ["Blood pressure measurements, venipuncture, and IV lines", "Gentle visual inspection", "Palpating for a thrill", "Listening for a bruit"], "a": 0, "exp": "Never take blood pressures, perform venipuncture, or start IV lines in the dialysis access arm."}, {"cat": "Renal & CRRT", "q": "Why must a nurse monitor a temporary dialysis catheter removal site for several hours?", "opts": ["Because dialysis catheters are larger in diameter, risking recurrent bleeding", "Because the skin grows back rapidly", "To check for hair growth", "To prevent dehydration"], "a": 0, "exp": "Because dialysis catheters are larger in diameter, apply pressure post-removal and monitor for several hours for recurrent bleeding."}, {"cat": "Renal & CRRT", "q": "Who must perform removal of a tunneled dialysis catheter?", "opts": ["Trained nurses with demonstrated competency (using local anesthesia and cuff dissection)", "Any nursing student", "Unlicensed assistive personnel", "The patient's family"], "a": 0, "exp": "Tunneled catheter removal requires local anesthesia, dissection around the cuff, and must be performed by trained, competent clinicians."}, {"cat": "Renal & CRRT", "q": "How do thrombolytics restore patency in clotted venous catheters?", "opts": ["They activate the fibrinolytic system to dissolve intravascular thrombi", "They shrink the catheter lumen", "They freeze the blood clot", "They lower arterial pressure"], "a": 0, "exp": "Thrombolytics (enzymes derived from streptococcal bacteria) activate the fibrinolytic system to dissolve intravascular thrombi."}, {"cat": "Renal & CRRT", "q": "How often should BP and pulse be recorded during hemodialysis in a stable patient?", "opts": ["At least every 30 minutes", "Every 4 hours", "Once before and once after", "Every 2 hours"], "a": 0, "exp": "A dialysis nurse stays in constant attendance and records BP and pulse at least every 30 minutes when stable."}, {"cat": "Renal & CRRT", "q": "What are common complications to assess during hemodialysis?", "opts": ["Hypotension, cramps, headache, nausea, and disequilibrium syndrome", "Hypertension and polyuria", "Euphoria and hunger", "Dry cough and rash"], "a": 0, "exp": "Assess for hypotension, cramps, headache, nausea, and disequilibrium syndrome during HD."}, {"cat": "Renal & CRRT", "q": "For which patient population is CRRT primarily used instead of intermittent hemodialysis?", "opts": ["Critically ill or hemodynamically unstable patients", "Healthy outpatients", "Patients needing 1 hour of dialysis", "Mildly dehydrated patients"], "a": 0, "exp": "CRRT runs continuously over 24+ hours and is used for critically ill or hemodynamically unstable patients who cannot tolerate rapid fluid/solute removal."}, {"cat": "Renal & CRRT", "q": "What are the three things CRRT removes continuously?", "opts": ["Water (ultrafiltration), electrolytes, and small- to medium-sized molecules (urea, creatinine, toxins)", "Red blood cells, platelets, and plasma", "Insulin, glucose, and fat", "Oxygen, nitrogen, and CO2"], "a": 0, "exp": "CRRT removes water, electrolytes, and small- to medium-sized molecules while replacing fluid with a physiologic solution."}, {"cat": "Renal & CRRT", "q": "If access flow drops during CRRT, what is the first nursing action?", "opts": ["Pause treatment and manually flush each lumen with saline to assess patency", "Pull the catheter out immediately", "Increase blood pump speed to maximum", "Ignore the alarm"], "a": 0, "exp": "Pause treatment and manually flush each lumen with saline; if flow is not restored, notify the physician for thrombolytics or replacement."}, {"cat": "Renal & CRRT", "q": "What is the early sign of clotting in a CRRT circuit?", "opts": ["Decreased ultrafiltration rate that does not improve with increased blood flow", "Bright red blood lines", "Increased clotting times", "Decreased venous pressure"], "a": 0, "exp": "Early sign of CRRT clotting is decreased ultrafiltration rate not improving with increased blood flow."}, {"cat": "Renal & CRRT", "q": "What are the progressive signs of clotting in a CRRT circuit?", "opts": ["↑ Venous pressure, ↓ arterial pressure, darkened blood lines, low clotting times", "↓ Venous pressure, ↑ arterial pressure, bright lines", "No change in pressures", "Increased urine output"], "a": 0, "exp": "Progressive clotting signs: increased venous pressure, decreased arterial pressure, darkened blood lines, and low clotting times."}, {"cat": "Renal & CRRT", "q": "If clotting occurs in a CRRT circuit, what should the nurse do before changing the system?", "opts": ["Return as much blood as possible to the patient", "Discard all blood in the circuit immediately", "Turn off the monitor", "Give a fluid bolus of 3L"], "a": 0, "exp": "If clotting occurs, return as much blood as possible to the patient before changing the system."}, {"cat": "Shock & MODS", "q": "What Mean Arterial Pressure (MAP) value suggests global tissue hypoperfusion and a shock state?", "opts": ["MAP < 60 mm Hg", "MAP < 90 mm Hg", "MAP < 100 mm Hg", "MAP < 80 mm Hg"], "a": 0, "exp": "A patient with MAP < 60 mm Hg or evidence of global tissue hypoperfusion is considered to be in a shock state."}, {"cat": "Shock & MODS", "q": "When cells lack oxygen and resort to anaerobic metabolism, what by-product causes systemic metabolic acidosis?", "opts": ["Lactate", "Glucose", "Bilirubin", "Albumin"], "a": 0, "exp": "Anaerobic metabolism produces lactate as a by-product, causing systemic metabolic acidosis."}, {"cat": "Shock & MODS", "q": "What is the primary goal in treating patients in shock?", "opts": ["Reestablish perfusion to provide adequate oxygen to meet cellular needs", "Lower blood pressure below 90/60", "Suppress urine output", "Induce anaerobic metabolism"], "a": 0, "exp": "The primary goal is to reestablish perfusion to deliver adequate oxygen to the cells."}, {"cat": "Shock & MODS", "q": "Which fluid volume loss defines Class I (mild) hypovolemic shock?", "opts": ["Up to 15%–20% (≈ 750 mL)", "30%–40% (1500–2000 mL)", "More than 50%", "5% (200 mL)"], "a": 0, "exp": "Class I (mild shock) indicates fluid loss up to 15%–20% or ≈ 750 mL."}, {"cat": "Shock & MODS", "q": "In Class I hypovolemic shock, what symptoms may the patient present with?", "opts": ["Appears free of symptoms except possible slight anxiety, cool extremities, increased cap refill", "Coma and cardiac arrest", "Anuria and HR > 150", "Ashen, cold, clammy skin with BP 60/40"], "a": 0, "exp": "In Class I shock, compensatory mechanisms maintain CO; slight anxiety, cool extremities, and delayed cap refill may appear."}, {"cat": "Shock & MODS", "q": "Which fluid volume loss defines Class III (moderate) hypovolemic shock?", "opts": ["30%–40% (1500–2000 mL)", "15%–20% (750 mL)", "5%–10% (300 mL)", "60%–70% (3500 mL)"], "a": 0, "exp": "Class III shock occurs with a fluid volume loss of 30%–40% or 1500–2000 mL."}, {"cat": "Shock & MODS", "q": "What is the major compensatory blood pressure response seen in Class III hypovolemic shock?", "opts": ["Increased diastolic blood pressure", "Increased pulse pressure", "Zero heart rate", "Decreased systemic vascular resistance"], "a": 0, "exp": "Increased diastolic blood pressure is a major compensatory response in Class III shock."}, {"cat": "Shock & MODS", "q": "In Class III hypovolemic shock, the heart rate may exceed:", "opts": ["120 beats/min", "60 beats/min", "80 beats/min", "90 beats/min"], "a": 0, "exp": "Heart rate may exceed 120 beats/min in Class III shock, and dysrhythmias may develop."}, {"cat": "Shock & MODS", "q": "What skin appearance characterizes Class III hypovolemic shock?", "opts": ["Ashen, cold, and clammy with marked delayed capillary refill", "Warm, flushed, and dry", "Pink and moist", "Jaundiced and hot"], "a": 0, "exp": "In Class III shock, the skin becomes ashen, cold, and clammy with marked delayed capillary refill."}, {"cat": "Shock & MODS", "q": "What is the first-line fluid therapy for volume resuscitation in hypovolemic shock?", "opts": ["Isotonic crystalloid solutions (Lactated Ringer's or 0.9% normal saline)", "D5W", "0.45% normal saline", "Albumin only"], "a": 0, "exp": "First-line therapy is isotonic crystalloids such as Lactated Ringer's or 0.9% normal saline."}, {"cat": "Shock & MODS", "q": "Which two parameters are monitored during fluid resuscitation to confirm adequate tissue perfusion?", "opts": ["Serum lactate and urine output", "Blood glucose and cholesterol", "WBC and ESR", "AST and ALT"], "a": 0, "exp": "Monitor serum lactate and urine output during fluid resuscitation to ensure adequate tissue perfusion."}, {"cat": "Shock & MODS", "q": "What size IV catheter is essential for rapid fluid resuscitation in hypovolemic shock?", "opts": ["16-gauge or larger", "24-gauge", "22-gauge", "20-gauge only"], "a": 0, "exp": "Adequate IV access (16-gauge or larger) in large or central veins is essential."}, {"cat": "Shock & MODS", "q": "Why should IV fluids ideally be warmed during rapid infusion in shock?", "opts": ["To limit the negative effects of hypothermia", "To kill bacteria", "To dissolve clots", "To lower blood pressure"], "a": 0, "exp": "Fluids should be warmed during infusion to limit the negative effects of hypothermia."}, {"cat": "Shock & MODS", "q": "What risk occurs if large volumes of fluids are administered too quickly?", "opts": ["Pulmonary congestion inhibiting adequate ventilation", "Severe hypoglycemia", "Hypothermia only", "Immediate kidney recovery"], "a": 0, "exp": "Large volumes given too quickly may cause pulmonary congestion and inhibit ventilation."}, {"cat": "Shock & MODS", "q": "What is the most common cause of cardiogenic shock?", "opts": ["Acute myocardial infarction (MI)", "Dehydration", "Anaphylaxis", "Sepsis"], "a": 0, "exp": "The most common cause of cardiogenic shock is acute myocardial infarction (MI)."}, {"cat": "Shock & MODS", "q": "Which left ventricular ejection fraction on admission is a risk factor for inpatient cardiogenic shock?", "opts": ["Less than 35%", "Less than 65%", "Greater than 50%", "Exactly 55%"], "a": 0, "exp": "LVEF < 35% on hospital admission is a risk factor for cardiogenic shock."}, {"cat": "Shock & MODS", "q": "Which hemodynamic findings define cardiogenic shock?", "opts": ["SBP < 90 mm Hg, MAP < 70 mm Hg, Cardiac Index < 2.2 L/min/m²", "SBP > 140, MAP > 100, CI > 4.0", "SBP 120, MAP 85, CI 3.0", "SBP 100, MAP 75, CI 2.8"], "a": 0, "exp": "Cardiogenic shock hemodynamics: SBP < 90 mm Hg, MAP < 70 mm Hg, and Cardiac Index < 2.2 L/min/m²."}, {"cat": "Shock & MODS", "q": "What does recurrent chest pain in a patient with cardiogenic shock often indicate?", "opts": ["Extension of the infarcted myocardial tissue", "Indigestion", "Anxiety only", "Recovery of the heart"], "a": 0, "exp": "Recurrent chest pain often indicates extension of the infarcted tissue."}, {"cat": "Shock & MODS", "q": "Which physical skin and pulse pressure finding is characteristic of cardiogenic shock?", "opts": ["Cool skin with narrow pulse pressure", "Warm flushed skin with wide pulse pressure", "Hot dry skin with bounding pulse", "Jaundiced skin with normal pulse pressure"], "a": 0, "exp": "Cardiogenic shock presents with cool, pale, moist skin and a narrow pulse pressure."}, {"cat": "Shock & MODS", "q": "Which pulmonary finding is typically heard on auscultation in cardiogenic shock?", "opts": ["Inspiratory crackles and possible wheezing", "Absent breath sounds bilaterally", "Normal vesicular sounds", "Stridor only"], "a": 0, "exp": "Pulmonary findings include dyspnea, increased RR, inspiratory crackles, possible wheezing, decreased PaO2, and respiratory alkalosis."}, {"cat": "Shock & MODS", "q": "Which radiographic findings appear in cardiogenic shock?", "opts": ["Enlarged heart and pulmonary congestion", "Small heart and clear lungs", "Rib fractures", "Pneumothorax"], "a": 0, "exp": "Chest X-ray shows an enlarged heart and pulmonary congestion."}, {"cat": "Shock & MODS", "q": "How is Multiple Organ Dysfunction Syndrome (MODS) defined?", "opts": ["Progressive physiologic failure of 2 or more separate organ systems requiring intervention to maintain homeostasis", "Failure of 1 organ system with full recovery", "Chronic arthritis", "Mild viral syndrome"], "a": 0, "exp": "MODS is progressive failure of ≥ 2 separate organ systems in an acutely ill patient such that homeostasis cannot be maintained without intervention."}, {"cat": "Shock & MODS", "q": "What is the estimated mortality rate for dysfunction/failure of 2 or more organ systems vs. 5 organ systems?", "opts": ["54% for ≥ 2 systems; 100% for 5 systems", "10% for ≥ 2 systems; 50% for 5 systems", "25% for ≥ 2 systems; 75% for 5 systems", "5% for ≥ 2 systems; 20% for 5 systems"], "a": 0, "exp": "Mortality is estimated at 54% for ≥ 2 organ systems and increases to 100% when 5 organ systems fail."}, {"cat": "Shock & MODS", "q": "Which age group is at high risk for MODS due to decreased organ reserve and comorbidities?", "opts": ["65 years old or older", "Under 18 years", "20–30 years", "35–45 years"], "a": 0, "exp": "Patients 65 years old or older are at high risk due to decreased organ reserve and comorbidities."}, {"cat": "Shock & MODS", "q": "When a patient with MODS suddenly develops refractory hypoxemia despite high-flow oxygen, what should the nurse prepare for?", "opts": ["Mechanical ventilation", "Discharge home", "Oral fluids", "Lower the head of the bed"], "a": 0, "exp": "When refractory hypoxemia occurs despite high-flow O2, prepare for mechanical ventilation."}, {"cat": "Shock & MODS", "q": "How often should serum lactate be monitored in MODS?", "opts": ["On admission and then at least once daily", "Once a week", "Once a month", "Never"], "a": 0, "exp": "Monitor serum lactate level on admission and then at least once daily; lactate may confirm hypoperfusion even without hypotension."}, {"cat": "Shock & MODS", "q": "When a patient with MODS develops fever and increased WBC, what is the priority action?", "opts": ["Obtain culture and start antibiotics based on culture results", "Withhold all fluids", "Give sedatives immediately", "Turn off alarms"], "a": 0, "exp": "Obtain cultures and initiate antibiotics based on culture results when fever and elevated WBC occur."}, {"cat": "Shock & MODS", "q": "When a patient with MODS suddenly develops tachycardia, hypothermia (35°C), and rapid respiration, what should the nurse do?", "opts": ["Treat hypothermia and notify the physician", "Apply ice packs", "Ignore the findings", "Reduce oxygen"], "a": 0, "exp": "Treat hypothermia and notify the physician immediately."}, {"cat": "Shock & MODS", "q": "If a patient with MODS presents with jaundice and confusion, what should the nurse assess first?", "opts": ["Hepatic encephalopathy", "Deep vein thrombosis", "Peptic ulcer disease", "Renal calculi"], "a": 0, "exp": "Jaundice and confusion in a MODS patient require assessing first for hepatic encephalopathy."}];
+const CAT_META = {
+  "ARF & ARDS":  { icon: "🫁", bg: "bg-lilac" },
+  "ICP & Coma":  { icon: "🧠", bg: "bg-mint" },
+  "MV Part 1":   { icon: "⚙️", bg: "bg-blue" },
+  "MV Part 2":   { icon: "🩺", bg: "bg-pink" },
+  "Liver & DIC": { icon: "🧪", bg: "bg-yellow" },
+  "Renal & CRRT":{ icon: "💧", bg: "bg-peach" },
+  "Shock & MODS":{ icon: "❤️", bg: "bg-lilac" }
+};
+
+const AD_MESSAGES = [
+  '© 2026 AMER <span class="heart-main">❤️</span> ALSHARIF — All Rights Reserved',
+  'Crafted with Love by AMER <span class="heart-main">💖</span> ALSHARIF',
+  'Quiz Amer • Critical Care Nursing © AMER <span class="heart-main">❤️</span> ALSHARIF'
+];
+let adIdx = 0;
+setInterval(() => {
+  adIdx = (adIdx + 1) % AD_MESSAGES.length;
+  const tb = document.getElementById('taskbar-ad');
+  if (tb) tb.innerHTML = AD_MESSAGES[adIdx];
+}, 4200);
+
+// Spawn flying hearts from the frozen taskbar
+setInterval(() => {
+  const bar = document.getElementById('frozen-taskbar');
+  if (!bar) return;
+  const rect = bar.getBoundingClientRect();
+  const h = document.createElement('span');
+  h.className = 'flying-heart';
+  h.textContent = ['❤️','💖','💗','💕'][Math.floor(Math.random()*4)];
+  h.style.left = (rect.left + rect.width/2 + (Math.random()*120 - 60)) + 'px';
+  h.style.top = (rect.top + 12) + 'px';
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 1800);
+}, 950);
+
+// Theme
+function setTheme(t) {
+  document.body.setAttribute('data-theme', t);
+  localStorage.setItem('quiz_amer_pop_theme', t);
+}
+setTheme(localStorage.getItem('quiz_amer_pop_theme') || 'mint');
+
+// Fullscreen
+function toggleFullScreen() {
+  const btn = document.getElementById('fs-btn');
+  if (!document.fullscreenElement) {
+    document.documentElement.requestFullscreen().then(() => {
+      if (btn) btn.textContent = '🗗 Exit';
+    }).catch(() => {});
+  } else {
+    document.exitFullscreen().then(() => {
+      if (btn) btn.textContent = '⛶ Full';
+    }).catch(() => {});
+  }
+}
+document.addEventListener('fullscreenchange', () => {
+  const btn = document.getElementById('fs-btn');
+  if (btn) btn.textContent = document.fullscreenElement ? '🗗 Exit' : '⛶ Full';
+});
+
+let state = JSON.parse(localStorage.getItem('quiz_amer_ccn_v2') || '{"coins":0,"streak":0,"bestStreak":0,"answered":{},"bookmarks":[]}');
+let deck = QUESTIONS.map((q,i) => ({...q, id:i}));
+let idx = 0;
+let seconds = 0;
+setInterval(() => {
+  if (!document.getElementById('tab-quiz').classList.contains('hidden')) {
+    seconds++;
+    const m = String(Math.floor(seconds/60)).padStart(2,'0');
+    const s = String(seconds%60).padStart(2,'0');
+    document.getElementById('q-timer').textContent = m + ':' + s;
+  }
+}, 1000);
+
+function save() {
+  localStorage.setItem('quiz_amer_ccn_v2', JSON.stringify(state));
+  updateStats();
+}
+
+function showTab(name) {
+  document.querySelectorAll('.app-shell > section').forEach(s => s.classList.add('hidden'));
+  document.getElementById('tab-' + name).classList.remove('hidden');
+  document.querySelectorAll('.dock-btn').forEach(b => b.classList.remove('active'));
+  const d = document.getElementById('dock-' + name);
+  if (d) d.classList.add('active');
+  if (name === 'home') renderHome();
+  if (name === 'leaderboard') renderLeaderboard();
+  if (name === 'bank') renderBank();
+  if (name === 'bookmarks') renderBookmarks();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function updateStats() {
+  document.getElementById('coins').textContent = state.coins;
+  const keys = Object.keys(state.answered);
+  const correct = keys.filter(k => state.answered[k] === QUESTIONS[k].a).length;
+  const acc = keys.length ? Math.round((correct/keys.length)*100) + '%' : '0%';
+  const chip = document.getElementById('acc-chip');
+  if (chip) chip.textContent = acc;
+}
+
+function renderHome() {
+  const grid = document.getElementById('cat-squares');
+  grid.innerHTML = '';
+  Object.keys(CAT_META).forEach(cat => {
+    const count = QUESTIONS.filter(q => q.cat === cat).length;
+    const el = document.createElement('div');
+    el.className = 'cat-tile ' + CAT_META[cat].bg;
+    el.onclick = () => startQuiz(cat);
+    el.innerHTML = `<span class="ico">${CAT_META[cat].icon}</span><div class="title">${cat}</div><div class="cnt">${count} MCQs</div>`;
+    grid.appendChild(el);
+  });
+}
+
+function startQuiz(cat) {
+  deck = QUESTIONS.map((q,i) => ({...q, id:i}));
+  if (cat !== 'ALL') deck = deck.filter(q => q.cat === cat);
+  idx = 0;
+  showTab('quiz');
+  renderQ();
+}
+
+function renderQ() {
+  const q = deck[idx];
+  if (!q) return;
+  document.getElementById('q-count').textContent = `Question ${idx+1} of ${deck.length}`;
+  document.getElementById('q-text').textContent = q.q;
+  document.getElementById('q-cat').textContent = q.cat;
+  document.getElementById('q-ico').textContent = (CAT_META[q.cat] || {icon:'🩺'}).icon;
+  document.getElementById('bm-btn').textContent = state.bookmarks.includes(q.id) ? '★ Saved' : '☆ Save';
+
+  const optsEl = document.getElementById('q-opts');
+  const expEl = document.getElementById('q-exp');
+  optsEl.innerHTML = '';
+  expEl.classList.remove('show');
+  expEl.innerHTML = `<strong>Rationale:</strong> ${q.exp}`;
+
+  const letters = ['A','B','C','D'];
+  const prev = state.answered[q.id];
+  q.opts.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt-row';
+    if (prev !== undefined) {
+      btn.disabled = true;
+      if (i === q.a) btn.classList.add('correct');
+      else if (i === prev) btn.classList.add('wrong');
+    }
+    btn.innerHTML = `<span class="opt-badge">${letters[i]}</span><span>${opt}</span>`;
+    btn.onclick = () => pick(q, i);
+    optsEl.appendChild(btn);
+  });
+  if (prev !== undefined) expEl.classList.add('show');
+}
+
+function pick(q, choice) {
+  if (state.answered[q.id] !== undefined) return;
+  state.answered[q.id] = choice;
+  if (choice === q.a) {
+    state.coins += 10;
+    state.streak += 1;
+    if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+  } else {
+    state.streak = 0;
+  }
+  save();
+  renderQ();
+}
+
+function toggleHint() { document.getElementById('q-exp').classList.toggle('show'); }
+function nextQ() { if (idx < deck.length - 1) { idx++; renderQ(); } }
+function prevQ() { if (idx > 0) { idx--; renderQ(); } }
+function shuffleDeck() { deck.sort(() => Math.random() - 0.5); idx = 0; renderQ(); }
+function toggleBookmark() {
+  const id = deck[idx].id;
+  const p = state.bookmarks.indexOf(id);
+  if (p >= 0) state.bookmarks.splice(p, 1);
+  else state.bookmarks.push(id);
+  save(); renderQ();
+}
+
+function renderLeaderboard() {
+  const rows = Object.keys(CAT_META).map(cat => {
+    const items = QUESTIONS.map((q,i) => ({...q, id:i})).filter(q => q.cat === cat);
+    const done = items.filter(q => state.answered[q.id] !== undefined).length;
+    const correct = items.filter(q => state.answered[q.id] === q.a).length;
+    const score = correct * 10;
+    return { cat, icon: CAT_META[cat].icon, done, total: items.length, correct, score };
+  }).sort((a,b) => b.score - a.score || b.done - a.done);
+
+  const [p1, p2, p3] = [rows[0], rows[1], rows[2]];
+  document.getElementById('podium').innerHTML = `
+    <div class="pod-col">
+      <div class="pod-avatar">${p2.icon}</div>
+      <div class="pod-name">${p2.cat}</div>
+      <div class="pod-score">🪙 ${p2.score}</div>
+      <div class="pod-bar p2">2</div>
+    </div>
+    <div class="pod-col">
+      <div class="pod-avatar">${p1.icon}</div>
+      <div class="pod-name">${p1.cat}</div>
+      <div class="pod-score">🪙 ${p1.score}</div>
+      <div class="pod-bar p1">1</div>
+    </div>
+    <div class="pod-col">
+      <div class="pod-avatar">${p3.icon}</div>
+      <div class="pod-name">${p3.cat}</div>
+      <div class="pod-score">🪙 ${p3.score}</div>
+      <div class="pod-bar p3">3</div>
+    </div>
+  `;
+
+  document.getElementById('rank-list').innerHTML = rows.slice(3).map((r, i) => `
+    <div class="rank-row">
+      <div class="rank-left">
+        <div class="rank-num">#${i+4}</div>
+        <div style="font-size:24px">${r.icon}</div>
+        <div>
+          <div class="rank-title">${r.cat}</div>
+          <div class="rank-sub">${r.done} / ${r.total} completed</div>
+        </div>
+      </div>
+      <div class="rank-pill">🪙 ${r.score}</div>
+    </div>
+  `).join('');
+}
+
+function renderBank() {
+  const term = document.getElementById('search-input').value.toLowerCase();
+  const filtered = QUESTIONS.map((q,i) => ({...q, id:i})).filter(q =>
+    q.q.toLowerCase().includes(term) || q.cat.toLowerCase().includes(term) || q.exp.toLowerCase().includes(term)
+  );
+  document.getElementById('bank-list').innerHTML = filtered.map(q => `
+    <div class="bank-card">
+      <div style="font-size:11px;font-weight:900;color:var(--accent-dark);margin-bottom:4px">${q.cat} • #${q.id+1}</div>
+      <div style="font-weight:800;margin-bottom:6px">${q.q}</div>
+      <div style="font-size:13px;color:var(--green-fill);font-weight:800">✔ ${q.opts[q.a]}</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:4px">${q.exp}</div>
+    </div>
+  `).join('');
+}
+
+function renderBookmarks() {
+  const list = document.getElementById('bm-list');
+  if (!state.bookmarks.length) {
+    list.innerHTML = '<div class="bank-card" style="text-align:center">No saved questions yet. Tap ☆ Save during a quiz!</div>';
+    return;
+  }
+  list.innerHTML = state.bookmarks.map(id => {
+    const q = QUESTIONS[id];
+    return `<div class="bank-card">
+      <div style="font-size:11px;font-weight:900;color:var(--accent-dark);margin-bottom:4px">${q.cat}</div>
+      <div style="font-weight:800;margin-bottom:6px">${q.q}</div>
+      <div style="font-size:13px;color:var(--green-fill);font-weight:800">✔ ${q.opts[q.a]}</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:4px">${q.exp}</div>
+    </div>`;
+  }).join('');
+}
+
+// Auto-dismiss 3-second intro animation
+window.addEventListener('DOMContentLoaded', () => {
+  const intro = document.getElementById('intro-overlay');
+  if (!intro) return;
+  setTimeout(() => {
+    intro.classList.add('hide');
+    setTimeout(() => intro.remove(), 550);
+  }, 3000);
+});
+
+updateStats();
+renderHome();
+</script>
+</body>
+</html>
